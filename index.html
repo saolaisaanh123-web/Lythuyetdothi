@@ -1,0 +1,2171 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lý thuyết đồ thị</title>
+<script id="course-data" type="application/json">
+{
+  "lessons": [
+    {
+      "id": "phan-loai",
+      "title": "Đỉnh, cạnh và phân loại",
+      "pages": "2–22",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Đồ thị G = (V, E) gồm tập đỉnh khác rỗng V và đa tập cạnh E. Trong đồ thị vô hướng, cạnh là cặp đỉnh không sắp thứ tự. Trong đồ thị có hướng, cung là cặp có thứ tự, từ gốc đến ngọn."
+        ],
+        [
+          "Chú ý",
+          "Cạnh song song nối cùng một cặp đỉnh. Với cung song song, cả gốc và ngọn đều giống nhau. Khuyên có hai đầu mút trùng nhau."
+        ],
+        [
+          "Định nghĩa",
+          "Đơn đồ thị vô hướng không có cạnh song song hay khuyên. Đa đồ thị vô hướng cho phép cạnh song song. Giả đồ thị cho phép cả cạnh song song lẫn khuyên."
+        ],
+        [
+          "Ví dụ",
+          "Hình ở trang 5 có hai cạnh nối v₁ với v₂, một khuyên tại v₂, một cạnh nối v₂ với v₃ và đỉnh cô lập v₄."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "ma-tran",
+      "title": "Ma trận kề",
+      "pages": "23–25, 32",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Theo một thứ tự đỉnh cố định, ô aᵢⱼ đếm số cạnh hoặc cung từ đỉnh i đến đỉnh j."
+        ],
+        [
+          "Chú ý",
+          "Bổ sung · Ma trận vô hướng đối xứng. Một khuyên đóng góp 1 vào ô đường chéo theo quy ước đếm cạnh của PDF."
+        ],
+        [
+          "Ví dụ",
+          "Trang 32 dùng thứ tự a, b, c, d, e, f cho W₅, trong đó f là tâm bánh xe."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "bac",
+      "title": "Bậc đỉnh và định lý bắt tay",
+      "pages": "26–34",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Bậc của đỉnh vô hướng là số đầu mút cạnh tại đỉnh, trong đó khuyên được tính hai lần. Bậc vào đếm cung đến. Bậc ra đếm cung đi. Tổng hai bậc là bậc của đỉnh."
+        ],
+        [
+          "Định lý",
+          "Tổng bậc bằng 2m với m là số cạnh hoặc cung. Trong đồ thị có hướng, tổng bậc vào và tổng bậc ra đều bằng m. Số đỉnh bậc lẻ là số chẵn."
+        ],
+        [
+          "Chú ý",
+          "Đỉnh bậc 0 gọi là đỉnh cô lập. Đỉnh bậc 1 gọi là đỉnh treo."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "dang-cau",
+      "title": "Đẳng cấu và đồ thị con",
+      "pages": "35–42",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Hai đồ thị đẳng cấu nếu có song ánh giữa hai tập đỉnh bảo toàn quan hệ kề theo cả hai chiều."
+        ],
+        [
+          "Chú ý",
+          "Hai đơn đồ thị đẳng cấu có cùng số đỉnh, số cạnh và phân bố bậc. Bổ sung · Khi các số này bằng nhau, vẫn cần kiểm tra song ánh bảo toàn cạnh."
+        ],
+        [
+          "Định nghĩa",
+          "Đồ thị con lấy tập con của tập đỉnh và tập cạnh. Đồ thị con khung giữ toàn bộ tập đỉnh."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "duong-di",
+      "title": "Đường đi và chu trình",
+      "pages": "43–45, 52–54",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Đường đi xen kẽ đỉnh và cạnh liên tiếp. Độ dài là số cạnh đi qua. Trong đồ thị có hướng, đi theo chiều cung."
+        ],
+        [
+          "Định nghĩa",
+          "Đường đi đơn không lặp cạnh. Đường đi sơ cấp không lặp đỉnh. Chu trình có đỉnh đầu trùng đỉnh cuối."
+        ],
+        [
+          "Ví dụ",
+          "Ở trang 45, dãy a → b → c → d → b có độ dài 4."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "lien-thong",
+      "title": "Thành phần liên thông",
+      "pages": "46–51, 55–56",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Trong đồ thị vô hướng, hai đỉnh liên thông nếu trùng nhau hoặc có đường đi nối chúng. Các lớp đỉnh liên thông tạo thành các thành phần."
+        ],
+        [
+          "Định nghĩa",
+          "Xóa một cầu hoặc một đỉnh khớp khỏi đồ thị liên thông sẽ làm mất tính liên thông. Số liên thông cạnh hoặc đỉnh đo số cạnh hoặc đỉnh tối thiểu cần xóa, trong phạm vi định nghĩa ở trang 50."
+        ],
+        [
+          "Định nghĩa",
+          "Trong đồ thị có hướng, liên thông mạnh giữa hai đỉnh đòi hỏi có đường đi theo cả hai chiều."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "ho-do-thi",
+      "title": "Các họ đồ thị đặc biệt",
+      "pages": "57–66",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Kₙ có một cạnh cho mỗi cặp đỉnh khác nhau. Đồ thị k-đều có mọi đỉnh bậc k. Đồ thị lưỡng phân chia tập đỉnh thành hai phần, mỗi cạnh nối hai phần. Đồ thị lưỡng phân đủ có mọi cạnh nối hai phần."
+        ],
+        [
+          "Định nghĩa",
+          "Đồ thị bù của đơn đồ thị G có cùng tập đỉnh và chứa các cạnh của Kₙ còn thiếu trong G."
+        ],
+        [
+          "Ví dụ",
+          "Cₙ là vòng n đỉnh. Theo ký hiệu ở trang 61–64, Wₙ thêm một tâm nối với n đỉnh của Cₙ."
+        ],
+        [
+          "Chú ý",
+          "Bổ sung · Với Qₙ, mỗi đỉnh biểu diễn một chuỗi n bit. Hai đỉnh kề khi khác đúng một bit. Mỗi đỉnh có bậc n."
+        ]
+      ],
+      "chapter": 1
+    },
+    {
+      "chapter": 2,
+      "id": "trong-so",
+      "title": "Đồ thị có trọng số",
+      "pages": "67–69",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Mỗi cạnh hoặc cung e có trọng số thực w(e). Độ dài đường đi bằng tổng trọng số đã đi qua. Khoảng cách là độ dài nhỏ nhất."
+        ],
+        [
+          "Định nghĩa",
+          "Ma trận trọng số có 0 trên đường chéo, w(i,j) nếu có cạnh hoặc cung từ i đến j và ∞ nếu thiếu cạnh hoặc cung."
+        ]
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "dijkstra",
+      "title": "Thuật toán Dijkstra",
+      "pages": "70–77",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Gán nhãn nguồn bằng 0, các đỉnh khác bằng ∞. Chọn đỉnh chưa chốt có nhãn nhỏ nhất, chốt nó, rồi thử giảm nhãn của các đỉnh kề qua cạnh hoặc cung đi ra. Lặp đến hết các đỉnh tới được."
+        ],
+        [
+          "Chú ý",
+          "PDF trình bày trường hợp trọng số dương. Bổ sung · Thuật toán cũng dùng được với trọng số bằng 0. Với cạnh âm, một nhãn đã chốt có thể còn giảm về sau."
+        ],
+        [
+          "Ví dụ",
+          "Bổ sung · Với các cung A→B (2), A→C (5), C→B (−4), Dijkstra chốt B ở 2. Đường A→C→B chỉ dài 1. Đây là một lời giải mẫu cho BT3 ở trang 76."
+        ],
+        [
+          "Chú ý",
+          "BT2 trang 75 nhắc đến ma trận D nhưng trang đó không in ma trận. Bản tương tác dùng đồ thị bảy đỉnh trang 69 làm dữ liệu thay thế, với nhãn Bổ sung."
+        ]
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "ford-bellman",
+      "title": "Thuật toán Ford–Bellman",
+      "pages": "78–81",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Bắt đầu với nhãn nguồn 0, các nhãn còn lại ∞. Mỗi lượt thử đi thêm một cung từ các nhãn của lượt trước và giữ cả giá trị cũ nếu ngắn hơn. Khi nhãn ổn định thì dừng."
+        ],
+        [
+          "Chú ý",
+          "Bổ sung · Nếu còn giảm ở lượt thứ |V|, có chu trình âm đi tới được từ nguồn. Phép kiểm tra này không phát hiện chu trình âm ở một thành phần không tới được từ nguồn. Nếu có cung vào nguồn, cũng cần thử giảm nhãn của nguồn."
+        ],
+        [
+          "Ví dụ",
+          "Hai đồ thị BT1 và BT2 (trang 80–81) chỉ khác trọng số của cung 6→4."
+        ]
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "euler",
+      "title": "Đường đi và chu trình Euler",
+      "pages": "82–88",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Đường đi Euler đi qua mỗi cạnh hoặc cung đúng một lần. Chu trình Euler cũng quay lại đỉnh xuất phát."
+        ],
+        [
+          "Định lý",
+          "Đồ thị vô hướng liên thông có chu trình Euler khi và chỉ khi mọi đỉnh bậc chẵn. Nếu có đúng hai đỉnh bậc lẻ thì có đường đi Euler mở, với hai đầu là hai đỉnh lẻ."
+        ],
+        [
+          "Định lý",
+          "Đồ thị có hướng liên thông ở phần có cung có chu trình Euler khi bậc vào bằng bậc ra ở mỗi đỉnh."
+        ],
+        [
+          "Ví dụ",
+          "Bảy cầu Königsberg tạo thành đa đồ thị có bốn đỉnh bậc lẻ. Áp dụng điều kiện Euler để giải bài toán ở trang 84–86."
+        ]
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "fleury",
+      "title": "Thuật toán Fleury",
+      "pages": "89–90",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Với đồ thị Euler, bắt đầu từ một đỉnh có cạnh. Sau mỗi bước, xóa cạnh vừa dùng. Chỉ qua một cầu trong phần đồ thị còn lại khi không còn cạnh khác để chọn."
+        ],
+        [
+          "Chú ý",
+          "Bổ sung · Nếu dùng Fleury để tìm đường đi Euler mở, bắt đầu ở một trong hai đỉnh bậc lẻ."
+        ]
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "hamilton",
+      "title": "Chu trình Hamilton, Ore và Dirac",
+      "pages": "91–96",
+      "blocks": [
+        [
+          "Định nghĩa",
+          "Đường đi Hamilton đi qua mỗi đỉnh đúng một lần. Chu trình Hamilton quay về đỉnh xuất phát sau khi đi qua mọi đỉnh."
+        ],
+        [
+          "Định lý",
+          "Với đơn đồ thị vô hướng có n ≥ 3, Ore yêu cầu deg(u)+deg(v) ≥ n với mọi cặp không kề. Dirac yêu cầu deg(v) ≥ n/2 với mọi đỉnh. Mỗi điều kiện riêng đều đủ để có chu trình Hamilton."
+        ],
+        [
+          "Chú ý",
+          "Quy tắc dựng chu trình: giữ cả hai cạnh tại đỉnh bậc 2, tránh khép vòng con, loại các cạnh khác khi một đỉnh đã có hai cạnh được chọn, và kiểm tra xem việc loại cạnh có tạo đỉnh cô lập hoặc đỉnh treo không."
+        ],
+        [
+          "Định lý",
+          "Với đơn đồ thị có hướng liên thông mạnh, Meyniel dùng tổng bậc ≥ 2n−1 cho mọi cặp không có cung theo cả hai chiều. Ghouila-Houri dùng bậc tổng ≥ n tại mọi đỉnh. Camion áp dụng cho đồ thị hướng đầy đủ liên thông mạnh. Woodall dùng deg⁺(i)+deg⁻(j) ≥ n khi thiếu cung i→j giữa hai đỉnh khác nhau."
+        ]
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "type",
+      "lesson": "phan-loai",
+      "title": "Phân loại đồ thị",
+      "input": "Chọn loại cụ thể nhất theo cạnh và khuyên xuất hiện.",
+      "hint": "Xét khuyên trước, rồi đếm cạnh trùng.",
+      "options": [
+        "Đơn đồ thị",
+        "Đa đồ thị",
+        "Giả đồ thị"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "matrix",
+      "lesson": "ma-tran",
+      "title": "Viết ma trận kề",
+      "input": "Nhập từng hàng trên một dòng hoặc phân cách hàng bằng dấu chấm phẩy. Cách các số bằng dấu phẩy hoặc khoảng trắng.",
+      "hint": "Đếm cạnh hoặc cung cho từng cặp đỉnh theo đúng thứ tự.",
+      "chapter": 1
+    },
+    {
+      "id": "degree",
+      "lesson": "bac",
+      "title": "Tính bậc vô hướng",
+      "input": "Nhập một số.",
+      "hint": "Tính cả hai đầu mút của mỗi khuyên.",
+      "chapter": 1
+    },
+    {
+      "id": "directed",
+      "lesson": "bac",
+      "title": "Tính bậc có hướng",
+      "input": "Nhập bậc vào rồi đến bậc ra, cách nhau bằng dấu phẩy hoặc khoảng trắng.",
+      "hint": "Khuyên góp một đơn vị vào mỗi loại bậc.",
+      "chapter": 1
+    },
+    {
+      "id": "handshake",
+      "lesson": "bac",
+      "title": "Áp dụng định lý bắt tay",
+      "input": "Nhập số cạnh.",
+      "hint": "Mỗi cạnh đóng góp hai đầu mút vào tổng bậc.",
+      "chapter": 1
+    },
+    {
+      "id": "iso",
+      "lesson": "dang-cau",
+      "title": "Kiểm tra đẳng cấu",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Thử tìm một cách đổi tên đỉnh giữ nguyên các cặp kề.",
+      "options": [
+        "Có",
+        "Không"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "path",
+      "lesson": "duong-di",
+      "title": "Tìm đường đi sơ cấp",
+      "input": "Nhập dãy đỉnh, ví dụ A → B → C.",
+      "hint": "Bắt đầu ở đỉnh được yêu cầu và chỉ đi tới một đỉnh kề chưa dùng.",
+      "chapter": 1
+    },
+    {
+      "id": "cycle",
+      "lesson": "duong-di",
+      "title": "Tìm chu trình sơ cấp",
+      "input": "Nhập dãy đỉnh, lặp đỉnh đầu ở cuối.",
+      "hint": "Chọn một vòng ít nhất ba cạnh, chỉ lặp đỉnh xuất phát.",
+      "chapter": 1
+    },
+    {
+      "id": "components",
+      "lesson": "lien-thong",
+      "title": "Tìm thành phần liên thông",
+      "input": "Ví dụ A B; C D. Dùng dấu chấm phẩy hoặc xuống dòng để tách nhóm.",
+      "hint": "Từ một đỉnh, duyệt tất cả đỉnh tới được trước khi mở nhóm mới.",
+      "chapter": 1
+    },
+    {
+      "id": "family",
+      "lesson": "ho-do-thi",
+      "title": "Đếm đỉnh và cạnh",
+      "input": "Nhập số đỉnh rồi đến số cạnh.",
+      "hint": "Xác định số đỉnh và đếm cạnh trực tiếp hoặc từ tổng bậc.",
+      "chapter": 1
+    },
+    {
+      "chapter": 2,
+      "id": "weights",
+      "lesson": "trong-so",
+      "title": "Viết ma trận trọng số",
+      "input": "Nhập mỗi hàng trên một dòng hoặc cách hàng bằng dấu chấm phẩy. Dùng ∞ hoặc inf nếu không có cung.",
+      "hint": "Ghi 0 trên đường chéo và xét chiều cung."
+    },
+    {
+      "chapter": 2,
+      "id": "dijkstra1",
+      "lesson": "dijkstra",
+      "title": "Dijkstra · BT1 trang 74",
+      "input": "Nhập các khoảng cách theo thứ tự yêu cầu, cách nhau bằng khoảng trắng hoặc dấu phẩy. Dùng ∞ hoặc inf nếu không tới được.",
+      "hint": "Chốt U trước rồi thử giảm nhãn của R và Y.",
+      "fixture": "d1"
+    },
+    {
+      "chapter": 2,
+      "id": "dijkstra2",
+      "lesson": "dijkstra",
+      "title": "Dijkstra · BT2 trang 75",
+      "input": "Nhập các khoảng cách theo thứ tự yêu cầu, cách nhau bằng khoảng trắng hoặc dấu phẩy. Dùng ∞ hoặc inf nếu không tới được.",
+      "hint": "Từ V1, xét các cung đi ra. Chỉ cập nhật các đỉnh chưa chốt.",
+      "fixture": "d2"
+    },
+    {
+      "chapter": 2,
+      "id": "negative",
+      "lesson": "dijkstra",
+      "title": "Dijkstra · BT3 trang 76",
+      "input": "Nhập các khoảng cách theo thứ tự yêu cầu, cách nhau bằng khoảng trắng hoặc dấu phẩy. Dùng ∞ hoặc inf nếu không tới được.",
+      "hint": "So sánh nhãn B khi vừa chốt và khoảng cách thật qua C.",
+      "fixture": "d3"
+    },
+    {
+      "chapter": 2,
+      "id": "dijkstra4",
+      "lesson": "dijkstra",
+      "title": "Dijkstra · BT4 trang 77",
+      "input": "Nhập dãy đỉnh cách nhau bằng khoảng trắng, dấu phẩy hoặc mũi tên. Viết thêm dấu chấm phẩy và tổng độ dài, ví dụ A → B; 7.",
+      "hint": "Lưu đỉnh trước mỗi lần giảm nhãn, rồi lần ngược từ đích.",
+      "fixture": "d4"
+    },
+    {
+      "chapter": 2,
+      "id": "dijkstraSteps",
+      "lesson": "dijkstra",
+      "title": "Dijkstra từng bước",
+      "input": "Nhập nhãn sau mỗi lượt. Tách các lượt bằng dấu chấm phẩy hoặc xuống dòng, dùng ∞ hoặc inf cho nhãn vô cực.",
+      "hint": "Mỗi lượt chọn nhãn nhỏ nhất, rồi cập nhật các đỉnh kề.",
+      "fixture": "d1"
+    },
+    {
+      "chapter": 2,
+      "id": "dijkstraAllowed",
+      "lesson": "dijkstra",
+      "title": "Nhận biết trọng số âm",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Tìm cạnh hoặc cung có trọng số âm.",
+      "options": [
+        "Có",
+        "Không"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "bellman1",
+      "lesson": "ford-bellman",
+      "title": "Ford–Bellman · BT1 trang 80",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Nếu vẫn có nhãn giảm ở lượt thứ |V| thì có chu trình âm tới được.",
+      "options": [
+        "Có",
+        "Không"
+      ],
+      "fixture": "b1"
+    },
+    {
+      "chapter": 2,
+      "id": "bellman2",
+      "lesson": "ford-bellman",
+      "title": "Ford–Bellman · BT2 trang 81",
+      "input": "Nhập các khoảng cách theo thứ tự yêu cầu, cách nhau bằng khoảng trắng hoặc dấu phẩy. Dùng ∞ hoặc inf nếu không tới được.",
+      "hint": "Giữ nhãn tốt nhất của lượt trước và thử nối thêm một cung.",
+      "fixture": "b2"
+    },
+    {
+      "chapter": 2,
+      "id": "bellmanSteps",
+      "lesson": "ford-bellman",
+      "title": "Ford–Bellman từng bước",
+      "input": "Nhập nhãn sau mỗi lượt. Tách các lượt bằng dấu chấm phẩy hoặc xuống dòng, dùng ∞ hoặc inf cho nhãn vô cực.",
+      "hint": "Tính cả hàng mới từ hàng trước, kể cả khi đã tính xong một ô trong hàng mới.",
+      "fixture": "b2"
+    },
+    {
+      "chapter": 3,
+      "id": "eulerKind",
+      "lesson": "euler",
+      "title": "Điều kiện Euler vô hướng",
+      "input": "Chọn một trong ba khả năng.",
+      "hint": "Kiểm tra liên thông trước rồi đếm số đỉnh bậc lẻ.",
+      "options": [
+        "Chu trình Euler",
+        "Đường đi Euler mở",
+        "Không có"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "eulerDirected",
+      "lesson": "euler",
+      "title": "Điều kiện Euler có hướng",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Kiểm tra cân bằng bậc vào và bậc ra ở mọi đỉnh.",
+      "options": [
+        "Có",
+        "Không"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "eulerOdd",
+      "lesson": "euler",
+      "title": "Hai đầu đường đi Euler mở",
+      "input": "Nhập dãy đỉnh cách nhau bằng khoảng trắng, dấu phẩy hoặc mũi tên. Có thể nhập hai đầu theo bất kỳ thứ tự nào.",
+      "hint": "Hai đầu chính là hai đỉnh bậc lẻ."
+    },
+    {
+      "chapter": 3,
+      "id": "fleuryCycle",
+      "lesson": "fleury",
+      "title": "Fleury · Chu trình Euler trang 90",
+      "input": "Nhập dãy đỉnh cách nhau bằng khoảng trắng, dấu phẩy hoặc mũi tên. Lặp đỉnh đầu ở cuối.",
+      "hint": "Xóa cạnh vừa đi. Khi có lựa chọn, tránh cạnh làm mất kết nối trong đồ thị còn lại.",
+      "fixture": "euler90"
+    },
+    {
+      "chapter": 3,
+      "id": "fleuryOpen",
+      "lesson": "fleury",
+      "title": "Fleury · Đường đi Euler mở",
+      "input": "Nhập dãy đỉnh cách nhau bằng khoảng trắng, dấu phẩy hoặc mũi tên.",
+      "hint": "Xuất phát tại một đỉnh lẻ và ưu tiên cạnh không phải cầu."
+    },
+    {
+      "chapter": 3,
+      "id": "ore",
+      "lesson": "hamilton",
+      "title": "Kiểm tra điều kiện Ore",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Chỉ xét tổng bậc của các cặp đỉnh không kề.",
+      "options": [
+        "Có",
+        "Không"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "dirac",
+      "lesson": "hamilton",
+      "title": "Kiểm tra điều kiện Dirac",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Tìm bậc nhỏ nhất và so sánh với n/2.",
+      "options": [
+        "Có",
+        "Không"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "hamCycle",
+      "lesson": "hamilton",
+      "title": "Dựng chu trình Hamilton",
+      "input": "Nhập dãy đỉnh cách nhau bằng khoảng trắng, dấu phẩy hoặc mũi tên. Lặp đỉnh đầu ở cuối.",
+      "hint": "Đỉnh bậc 2 buộc phải dùng cả hai cạnh kề."
+    },
+    {
+      "chapter": 3,
+      "id": "hamForced",
+      "lesson": "hamilton",
+      "title": "Cạnh bắt buộc theo quy tắc bậc 2",
+      "input": "Nhập dãy đỉnh cách nhau bằng khoảng trắng, dấu phẩy hoặc mũi tên. Nhập đúng hai đỉnh kề theo thứ tự bất kỳ.",
+      "hint": "Liệt kê hai cạnh kề đỉnh được hỏi."
+    },
+    {
+      "chapter": 3,
+      "id": "hamExists",
+      "lesson": "hamilton",
+      "title": "Kiểm tra có chu trình Hamilton",
+      "input": "Chọn Có hoặc Không.",
+      "hint": "Tìm đỉnh bậc thấp hoặc thử đi qua mọi đỉnh trước khi quay lại đầu.",
+      "options": [
+        "Có",
+        "Không"
+      ]
+    }
+  ],
+  "exam": {
+    "minutes": 15,
+    "questions": 10
+  },
+  "flashcards": [
+    [
+      1,
+      "Khuyên được tính thế nào khi lấy bậc vô hướng?",
+      "Hai lần, vì cả hai đầu mút cùng ở một đỉnh.",
+      "bac"
+    ],
+    [
+      1,
+      "Ma trận kề đếm gì ở ô i,j?",
+      "Số cạnh hoặc cung từ đỉnh i đến đỉnh j.",
+      "ma-tran"
+    ],
+    [
+      1,
+      "Tổng bậc bằng bao nhiêu?",
+      "2m, với m là số cạnh hoặc cung.",
+      "bac"
+    ],
+    [
+      1,
+      "Wₙ có bao nhiêu đỉnh và cạnh?",
+      "n+1 đỉnh và 2n cạnh theo quy ước của PDF.",
+      "ho-do-thi"
+    ],
+    [
+      1,
+      "Khi nào hai đồ thị đẳng cấu?",
+      "Khi có song ánh giữa các đỉnh bảo toàn tính kề theo cả hai chiều.",
+      "dang-cau"
+    ],
+    [
+      2,
+      "Khởi tạo nhãn khoảng cách thế nào?",
+      "Nguồn bằng 0, các đỉnh còn lại bằng ∞.",
+      "dijkstra"
+    ],
+    [
+      2,
+      "Dijkstra chốt đỉnh nào?",
+      "Đỉnh chưa chốt có nhãn tạm nhỏ nhất.",
+      "dijkstra"
+    ],
+    [
+      2,
+      "Cạnh âm có thể gây lỗi gì trong Dijkstra?",
+      "Đường đi qua cạnh âm có thể làm giảm nhãn đã chốt.",
+      "dijkstra"
+    ],
+    [
+      2,
+      "Còn giảm nhãn ở lượt thứ n của Ford–Bellman có nghĩa gì?",
+      "Có chu trình âm đi tới được từ nguồn.",
+      "ford-bellman"
+    ],
+    [
+      3,
+      "Khi nào đồ thị vô hướng liên thông có chu trình Euler?",
+      "Tất cả các đỉnh đều có bậc chẵn.",
+      "euler"
+    ],
+    [
+      3,
+      "Fleury chọn cầu khi nào?",
+      "Khi không có cạnh khác để đi từ đỉnh hiện tại.",
+      "fleury"
+    ],
+    [
+      3,
+      "Điều kiện Ore là gì?",
+      "Mọi cặp đỉnh không kề có tổng bậc ít nhất n, với n ≥ 3.",
+      "hamilton"
+    ],
+    [
+      3,
+      "Điều kiện Dirac là gì?",
+      "Mọi đỉnh có bậc ít nhất n/2, với n ≥ 3.",
+      "hamilton"
+    ],
+    [
+      3,
+      "Có thể khép vòng con khi đang dựng Hamilton không?",
+      "Không. Chỉ khép vòng khi đã đi qua tất cả các đỉnh.",
+      "hamilton"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Những khái niệm và tính chất cơ bản",
+      "color": "#12634d"
+    },
+    {
+      "id": 2,
+      "title": "Bài toán đường đi ngắn nhất",
+      "color": "#235695"
+    },
+    {
+      "id": 3,
+      "title": "Đường đi Euler và Hamilton",
+      "color": "#7d3e79"
+    }
+  ],
+  "fixtures": {
+    "d1": {
+      "v": [
+        "u",
+        "r",
+        "s",
+        "t",
+        "x",
+        "z",
+        "w",
+        "y"
+      ],
+      "e": [
+        [
+          "u",
+          "r",
+          4
+        ],
+        [
+          "u",
+          "y",
+          1
+        ],
+        [
+          "r",
+          "s",
+          7
+        ],
+        [
+          "r",
+          "y",
+          2
+        ],
+        [
+          "r",
+          "t",
+          3
+        ],
+        [
+          "t",
+          "s",
+          3
+        ],
+        [
+          "s",
+          "x",
+          1
+        ],
+        [
+          "t",
+          "x",
+          1
+        ],
+        [
+          "t",
+          "z",
+          4
+        ],
+        [
+          "y",
+          "z",
+          3
+        ],
+        [
+          "z",
+          "w",
+          5
+        ],
+        [
+          "x",
+          "w",
+          3
+        ]
+      ],
+      "directed": false,
+      "source": "u",
+      "targets": [
+        "r",
+        "s",
+        "t",
+        "x",
+        "z",
+        "w",
+        "y"
+      ],
+      "caption": "PDF · trang 74",
+      "figure": {
+        "src": "data:image/webp;base64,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",
+        "alt": "Đồ thị vô hướng của BT1 Dijkstra",
+        "width": 490,
+        "height": 240
+      }
+    },
+    "d2": {
+      "v": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "e": [
+        [
+          "v1",
+          "v2",
+          5
+        ],
+        [
+          "v1",
+          "v3",
+          31
+        ],
+        [
+          "v1",
+          "v4",
+          40
+        ],
+        [
+          "v2",
+          "v3",
+          27
+        ],
+        [
+          "v3",
+          "v2",
+          26
+        ],
+        [
+          "v2",
+          "v5",
+          73
+        ],
+        [
+          "v5",
+          "v2",
+          70
+        ],
+        [
+          "v3",
+          "v5",
+          49
+        ],
+        [
+          "v3",
+          "v4",
+          8
+        ],
+        [
+          "v3",
+          "v6",
+          25
+        ],
+        [
+          "v3",
+          "v7",
+          38
+        ],
+        [
+          "v4",
+          "v6",
+          16
+        ],
+        [
+          "v6",
+          "v5",
+          23
+        ],
+        [
+          "v6",
+          "v7",
+          12
+        ],
+        [
+          "v5",
+          "v7",
+          9
+        ],
+        [
+          "v7",
+          "v5",
+          10
+        ]
+      ],
+      "directed": true,
+      "source": "v1",
+      "targets": [
+        "v2",
+        "v3",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "caption": "Bổ sung · Dữ liệu thay thế từ hình trang 69 (ma trận D không in ở trang 75)",
+      "figure": {
+        "src": "data:image/webp;base64,UklGRkQrAABXRUJQVlA4IDgrAADQkgCdASqTAXwBPlEkkEYjoaGhIZTbAHAKCWlu/HyYwMZ+Vyk5TdBG+AP4t+JXeZ/G/6B+sfib+Kfkn4v/up/qPeq/D/x+/nHAX/E/ov8p/oP7Ff0X9wPej+R/kF+QHis/wHqC/kn8G/l/9I/aX+x/th7If4f+OHSw9AL4B+E/0/+j/tR/tP3G9YD8U/F79+vkD6Af333AP5f/CP5n/Nv2h/1P/+/6Hzx/IP8P/Jf4p6ifh3sA/xD+Sf3P+i/tb/pf///t/wx/Dv6r/Zv63/oP8D//P958Nfxv+gf4f+6fuN/pf//+Af8w/i39k/o3+O/3P9w////R+w386f/H8zv2K9hb9Mf9L+bP7///8jEtSkS9PWC/8xQVen098rUpEvT0uszP901TmVueuYUx32TJqfQWT4Y+rTIafF9WtSkS9PfK1KLum7w9EAyTI/73bR7OyprsGVKRL098q1PMMNkkcZ5F6gq9Nr3puf8FLVv+ZgpBoykS9PfKtJVySJowGAZo0i/PYzS/V3sfX+dpMllu1hbSzR6dBgqAxXj4tOrGgZ+gqbYLoTiVUNdpoMtvIVugi3HhSJenqMWVjTfObPZ7jwCvUUihVJyc67QKEmPKnmtBKSXGJAfOIqj3fAX4oGEeAD/oM/wZUj6MsL2MbQZbycBlqw9vTYeGPVvLtdCueOfzchoS40535kGNHEeZJ0lOGRicMZNvZCgRv9R+EQyYUQ7q1pcGWZRuYbOP+RatOJleH22NQCG1pW3WMvDhdOZLHH5H9zhpgZQtQ9cE4/ogeBDJIOYUPLaVfL4jB+Pe6LONUiOhmLg9YW4e/spXlCCa5h/qjnkHp3emfArYeYjPeyQxtMxzRHtbJbQjzZqBHENZ0pRov4/RQikCZIsx1G+Q7ZFbnE9u6F0YkEjhUpmLu5OT/wtljCUI+a48kDs8oVwn+bGZgjEj2tJEliC+aKXFN7fffT6ep1vZmD0yQG65HhuOdal2kQ5xXkGwssoGCmMNYjHyxccdOqZ75Vow/z1a99PjCc6bS9iAND6+GTDGJSj8lCxnX+PBJkl4KBt2eTUKaZ0mW4P2zx/jJY9eGcmHVB20XXhEO1vQ8gT+Ed8rWyVralcStMQJ9rxwO1UJCesnEh968Sr6PBfkb6MJ0pvXFKkPFYIKaQKkk9wrVntNGG3FMOElxnXfjnPK25gEN+M/sH9dzCtuCKMYr3SHQSpoYiySkN2HajssGHHgqCvmVq3Yj9+4/lTj9fzWe2CnEwt0ZUjDbUV6jS4W1RHD/SjULwvcVEXQa+MSWypHlZ4SFbdeiex8WnBtBqVEjk/iRg/D71zJeJQ6nsk2mFIUltylLyE1oJMzs2CaNaYj0GPbKgfzfpCRygrtfgPHY5kTpOUFCrkpdMewkkpJyUkzQWt/XSOUE/XKETTzZpEvWXA8BDxCJ5BAD/HK4gkI6CgfT6e+VcJ74msxIXMFWQCQgQYLV7IgvNSWQyXjWDKlIl4xpEwDhXKTZgQrUeTJEZDFIPVGwL/IzJ3zZ5NuH1i5sCvd9qEq6Ge+VqUiXiErltcvLcRMKwY23hhWtBI5QTwAAP756HRR58PNwVYrcuPBirzfXaXyF682cjRp/6V1dxWWHTF5bg4lXehGipvJj/L/Ad3PYwsUzBWSheW69GERFj9WU3cqUggymBE4pY/rRgApmZ4sZsElBJtyq4ai8wK9L5C9ebOKrWiFIQsKAOI5c7gxyT+qG4+oYz9wHI0Cunb6/7+Ue24mm9NMnkd6A5KmS2QWAWdrwLxr40JrUGWx+XbKarwZXNuj5eiPnQP0g4CiPQF1rhtx4fEZ6J3pxGmafLdQVjWYjDm4FhqwTl932QUplTbMxjMRISsawn4fyEjfSrklwKjLA7C1A6KND33zct4qhedbCwBDg0Un8Q40Pc80G507R9DKzBgoBsAdUFlMIXt4AlRgZrwbz/WhP8rw2aA2Q4tkoxRWewMHQhFXu8xplnA5VFd3+hEYJLP/Y0xJzywMEZq1tpbIlzO8y0KYLmW2PBVSUTkeni4z1lSQGmvnD8UtW8MScoZIgtgR7aZyvjbNwSXS1PVtk8bgPxoMVveybQERG1Wv+G4DL6dW9QYE0jbRET2kBMDRumWB2cozQK7//pKSlnkB1Nv3qiSrJkllzBf54XsMTUYJKfVbfUFXs39c0S3hNsorR0u1b63eeXJ0H9Y1SxXzlm5RCJ6FEGenFv++Cs+XAA+s0226FbrEiCTlGAH/R9WFgSYIWPfnQj+QGU+dUidiNtvO7qkivtG4IORfCd7qucv5MJu2INLQ0+Hu6BO34zNXnnj2HH//ZO18gulWeA8P36cnFbzUQtLna3ocURBL1WIW9Gb2MwNHOFRg+kl2ucI+O2sI90Q5EoVvGcyQ76MK4+DSVWrDvgkmRO7AzEMNzaYJ4H9r5TFL+pfP7xjm6ztwQlO9GTbCTzz5Po8H52/YRB8BUt6/1w72Vn1fUbN8WKin4bgwPdVVo4hvXVGLPhlhx0T1kCQSE89w1bF+wrGi4Hx0UtTgl4Q333c6seWJZ+ySMY2gqnvK8TE/UmYyqhI1x32TuvaGOvdfpmmh9dJfnJoj/8g5W0GXVPOuto+uPAim0fpaGEA+TiQsFCPVJECl8m8zlG0IyZbSePgzaM6uZawCfGHNgOB/ngw/PTFHiDwryzrrwo4qiHHhMJRmStVAKPZoa5IfiKVwayPN90SvmnqvhhKYIsWGJqsDZULbG7yn2LAE3Dm0NcIxF9m4o7g+S6o67bvKyTpbsBLAElODl1Ia+a17buXj6lrumDOXeONxnH/Jk6PIylt+u+feQwDVau4pH4ZGEWMjz0ktaNY5Eb8B5rt2zPM/njPbFhs/jcyHtXR8/fVho2cvjog+Vv/z9ZERIwg2/JWlb7EaCsip6AttfXBR9Qc2s5TrqpNTZZFrdswXVMAIFD1W48t3j6euUIYizrrPhJkYnY2k03n+CD8NoxBDHC8oVPPEEGJt+TeCfI+VHLI3RXZKckieeDD89MUeIPCvDnaI2crAlqONwPzoNlynJ2BVWph4yCXZRl4Bl9C85isg90A+MLcxlgApGds2hdyS7MDmV0jqryUFR5mn+j+2OIYaVZavUBVuuNjLkmYxDo0iQgU6RvWROL2HnQWJ3g13fb4t3mowZCbS4IkN5K0fBQ0oSGTs5zgYCLNjInSCY6gM2Z1OfbYiQHjgf1ujPvqDQD4qJfid9TXkYRFoAWK37SZooWEdEc+CeGSwXBoElXM2G8AB9Borl+4tQacKNmSUzVklnsV4sVg4eBqxunf5a5Fxemok1/obeNoS10LGxvo8woNXixlstmx1AcZo0tvlzywmEwHSE41dxBsYv4mXXBG4n5IPVGzT6EGJd7K+Imq5GDqM2V7kwo+6BdDl5t3U7m36iN50HjdlaVIqBSFWGVHEYzzjif4UH8ANu5whPtGHLOMuW6dYySVU4nwSWLmmAhYOa30smdJO4xW2nZbm41u8X6NObbaukrFHBPqh3R0z2Qz0udY7m/rJFHMcZUGaj0/FpQd/7LKuFvRNY8pouGNumqR4siRTJ9d+asr3X/UzyoOTM+kiT771CH6F2t3auxKlQrgX6M24mfd3cBamRGLCoD6Ra6bER8R3WkEimKk9XfMM61gFLNf0VbNOXDSWksBrG88X7HYBUGlxpvqYJECnQbApibV27bjSgRJwOAA0iM3Rg6USRiVb19g3m2OcO4fIDVQReJAEZ8TodN0tzxByezpJ4MpjoZhxC5p5EFJEkHheLIQrhEs3OB3N5DjAYmGrR/CKGkNxa8hpdXzPiChBAyBUD11BlLBz48wFcgMPIxwco4LpGQhQB4upinPPYkzFrgTDwndwPd3i4iHUp/1fsBy+fBC5I8e9A2ik/mpKTLfRTA9JZ2E3kSXhRYebX59KbvVv9OVgS1HW75eOGFppDIBNnRPVjPtBaR0gIxMl+bjffAnPXCvUUaqj7JjKaL6NH+QwshfMK1e2rgJFJJuE+m/q2iV5R+VdR6rJyiHHD5siC5p8W10fMdmDGF9/WoOTYWp5bQgzjTp/VofCeh6XT7SnyQ/QLzpJ3Z7TfQ5bRG6SPKqwDBGasPYQQlcPZ9jTZ1g+3PLlCbrG9dAKKHnDYZe5aO/Uv2NjQCmYpV9B1CbAQE72uw2QkRylx0EICxiy/RGD5F3+nlRSS0VV2+U/i3ai8hDvbtx7d4OjwAZngHwoB2aFsf15mt7BrcwzvzrGSnAR7TyI3oQt9STeclsfq8rm370xOMkJsbQDcHGNLdhdBf/+cp6N9JTONL0ybYpTRpjj6jRycHOKRHQMnxjsHVxJCNdGxmXIIIWfup/qHlkaYWxuIoJf72EIiXcQX0y4OLn2cVkbqeB4mYaInpUK2OVAlZnAH1/WCLDMvDZZkFpmpuEqYDuVS+WaqqMjyK02gXwe2X7fbdJKkLlD4hUKK3WJEEnKMASAImpsKAQ8j3Le9ZNlXVn4iKYpLYipxmNEtTRz7PmgUOg8fho+4Cd4siMuTva0ev2LAc+hYlVVpHkG1UJ0jLFqMmosY/tjYS4jnCb2mTd49Q7Or+kp0ThFQiN+z2uc1XONaD4PB1eK52GnGNsktv3pJ5RelDCNgDM7mnFcC65yk4HPKgpr/HCuzan9k12tHHcBoLS24wfAzcff6GlPP0yMapukQhZpqbUTphhDKBVqovhKfOGcEjY97ePOgEDx0y3/8VOl2bVu9kG6C6A+A2nmCA99CWGEDLHBiDV3bhWJGAcCjKgHvJJrsUIByJ+7sbkcXJoRFgEfHWb9oj7hrdCmj/g0RvU0tSop/caTvpwJQGFiv1l/VZVqri0FJah6qpv+id/xaK7dmx8m3VIOcIsCH4YSUdOWV8wmiHFA1sv9wF9ljq1nsApdFxaRQWq0Ff7gudfdpKFTnhqFafHsC5g8shlxC49qRFmnWyf6xS4vc2qizyKHg+NXhRs7C8aLyZ095An4ZROSkm6d4ob5yxJJc4anfxWHmqqEfbK2UgG69z2W0M6PMTTWe8oAATcoFZSW3cXf0JU69o/jxANVtcDmycTBpJIq5vDPHAQsGW2PxZ00zTb25u648bn4H6I9ykWdE34f0f2ZNwE+HN47qcYB3qstUsWFQPDcR7aZyvjbNwSXX/HBBLxsGUDBSV4tVWtJm6u4cXFExwq1Bx5ewbwYWsKb3Wxe5gUH2eBTSLL3fbSFzsNEyWPfNox2V6VbNS2M1j5SrAYm+0K6gWJq4AW/NP5nn78K/as17Hn13zZ4XATo+xvHDgCXQr0lj6kUapu8qdRvi4eNijgsqPJGjJAwZTY8Cejw1iFbk7gh1kaFA1sSxSlHfcOpKi1Oux5vViRr2aXfFBNiljNXc8MVY4r+BLuxmNKAxi5MYHPPpoPwyO+yPULL/lEbHPAFWy6m3viIzS/shQ3asQln+9tAgndJg/L9jj51V/rIs1cNEYFqAVVSRX2jcEHIveU3PTCntywrlJzZjr7P5QNBuMcTgHFp7x3XbNJ4AAyexZsBsAWMA3TqBdAQ976f/ME18G0rhRJYjXpjyWa/T+iaQXYxSv3vQEYFp37v3S4DZ5J0Pd8cSRknPXkx4XrU4LhjTaaHljSRRkDWjw6H8lu0F1lujYH5N+k4+Y5MvyA1qa1D0L/08wpGqrMj3EowrsDkFW6Tncc4NWcY25pVPh/jUZOkR+K6FW0TqiOVURHcwV0JMAPgVzNdDP/8zOVrQjrYHkShZSHx23Kv+Kky6AA3EfXJ6lq54TE+KfBp1Wj1oG367IiPqSNVaqL4SnzhnA5Ij8FpnWSnKInNQbxAWGco3EG1SqD4YK4cLwJDWLdd7YWsXhCezIgHYDmbRWayrXTFiFQeyRCOMDdZBkU9fSJpJq03C4AJKuppGN8tVyEq06E0N7jFN10V5SzAPN394/UV4vabGguWLOsuFQqSWNzV+2z9AxwKXtfHH2DT6WC1fbDJbI5o3EFrV/mhBVd2Ge1e8cxTg1kcBK9YmINSHTXP2x60xBZ3ZH7g2OEBHT3oZLY2Df0ZuY7gfkwzy5+QjRCECA0TpqsuyLyTg8vculr0rjSergx3eGlqrPqeqQzEGkw+xVUctmNpuwrIJuHjf/8Dr36D63wijNJX22FmuXO0UzJ5C7gxSqo9varxPa6Yk8nxGJ+LMhCtyQE5OwKq1YjrVgai/3KS5oZheNZoWO/VYBP368Qphi9L3AKsYJ9rkyHK5AqfzS+52LZDuvm6+/0AZeQNBmMeM8EPpk8KhRoSjXGFeSE4xinPSYQdNC+M50gVfUscEYAgoYokEhGrhJR5PYiu3fA+qY8Ldvasa8VeNNLMOAAeNLPBx49EJXwkdGwfQ5+QBHsEpno4xqOt6GVnETL+antDEN9ZfrqRTpqeRchJpB7nByOJB59f4+Ws5X9hlRAREcGCogw6a4WPbKQoAbJeAdk8JNMzYdcTzpZcEE8gTreZDATAh6HoPhROUOwGxJY8B/OsT2oKuiYkozDVaqGNr3Icxvu/Pir4/do0Vl36EE4rgXoB81Mv2GmOfy4z0MSYO+0tynOn6G/h/sXZryx2bR4yfxYI+LHnPGW/om4LBbwCskEVLTWirAe9sVT5/FvonfeY0dtF8luFl7SBMmcQvQAlzCuoX/i1+5XP2iif45J3Kc+/71nBiiBNSFrhwzLtj/XilpoPQ6enpoBbKtC4rwmwOpEbwZir4/do0Vl4IZpOSxVLGopMGjnR99WaiVKFZoSS7mZp4KMmOXoVbFHJi9HdjcRqQB4WTw2gakTcwMSrexyydpEIJ8jsS0vjYgJvfropdTebjiUHbJCFLewFeY9jWIn05xi76BZf8hGqT4nIfeIZ8Yd3qGojYq/+eBRwGy29csvF04AsD1f4JGjpfQYhs/gKNj4w7OOgY2S5+x3A/JrEqub2zcSEnrvlGm1nWrPFzjrZa3py44izWx9v0TraQS8lZlnug43HZk1yFzA1OgVrh1TTF6UzcR9/YgeWMgoIFnEmH4poopG3BEJ6uyLyAKhqkCkKsBLp9voT265qJfSj05k6MzCzKBYXNvZLMl+ht8Mf5Y+CLSMYyb08pl5qBXqzClMHYXdkh4VczZF614QPJq/tmQtQQeYY5DgNEYAGafbKqXiTAxsrG/5ldUsrKiswyTB8ma8aW+uU8r3jgxXwlpD62/1aN3EYKsJO2n/qC257Xm4L8QbTqQqlxsadlR411DeQPsSAIVLPho5k36YmOtjx3ufayU+q2+oTg5gsK9ycxtN8mMQFFwzyJImr+fPFftxN5nCWO6OYL0mRO55EFHqp/71FO4GWoFPMiK6B0kh/EPuLh47AcVWMsnzQdxH2V2n92indISFrPriI5fvLR+/tqPGzU3+vZDhS8Qs8crVFRPS1z8HGakTkQ0J+elbVwaGRrFTBjCLLM7cMTu/EfthOE16qMTyrn5b6J33mNHbRgQr0lYbbV8YWvGnRxus+4z/fEGYxQv8P788WQIxZ0xo/8QYJPN33dr4sZHEgNU3oBaXUDGBvnt5aoCoonrIEgkJ57jJ48nDLWAioKHfaOBnbEhcxA1/az4CbJJMtRb9BiELPcEPhZWLP2Mqq4G7BcjfM34+hjEBnmiZDHK8CjV1ndBMBejnXYtgtAEaGL1foM+Ibmxd+LkAXr/ua9EXodcOPHohK+Ejo0n8ArhT0J6S/e1ZBAJZ2dZ0XBf89PCZkPYvPZqBcKCPGN6YMMQK8jW+u5dK3mGNR/NHwhjrSaoS9HB2gcSRIFHLnUf6xAY0mHDOmIQsuG45X2OYbeRQmZD1Y+MQICOWNWIstTmgkvpo2KmUwbeTYyedD3eF7WHXU7/93o8uTCDqKDG9iHtSKz00YGMQmOFSNQnmNiIGqscriAN9X6CVRW0fyq5akxGWLj7R/OEZlV9MxVtJWDl0gmerGTLUrdWEDHC5ef8yqAx3dxY5G4RJ8wB50cnXtudkUOs1EsZVveUQvTCgJqJuMYpKHWxfz9TbalBYwVSCF2eSZO8ryiRVQej212Rv/TV4Bo4obXGgSM71U+B/3UoE/mP5TDu7zYmP6CW+7gxrSovxZ2Jxk8QmIonybbt1V28/u0o1p38zNj5NxT2IhlNppsnSQqZ8todWtfNBMuBdLOUKTVlUbgeKzFej3p5SQDslb4oVd6iSFWOiDoAvX/c16IvQ8cpEiW+dl1ZnIfuzAG7Ko/KMULFvvOgiGHyIJ+PT/4IKNGl7e1QsPxNT+m4YWDR8BDRlJkrFobIMwiaI2NYRCJjHUqjV/jnXvUL1dpAPYgDJaScQL2yLKdgDXMqaNV4YqGaCxgc8+mg/DI77a5rkp5Bbs7PpIxTitL8ZlQOiYFvlGquOEVwIot9N2HU4yxllipvgszrHmIGOwb2srwP+na+OS7GMPGJPZxzT/pxbQDrnO08Q3JYWyhn+STwQpnHx0sDqipyFrNTZFS7uHkekTNmzZsVevscGp6VLv4n0hsOO8M8FPqqUZB7Php70Su1dRv/9jVA6hkXkTaE7qFskUrhGkW9tpkNWBhRMSGj835o+vL4Lzv8FTAm+1Y5J0Kz6InKIA7Ic/l2z/o4b/TzLzQIpwvk/iT7ZMAxW++eEAQBNXQ93VVrU2uSaYaPnlzM0IkPLddivJU2NgligHrcnX+Svaqd1dC4sg65oqwJvvlVcIk8WYkmQMI+z98CX4wjjp0/gE9I04Nr98ugUzSppK/CTP+j6ghNKveI8nLnzqsQhVfbihoRkneQtLOvaptW/qgKVEzUl7SabudWmPCzJ6121YSpRvo12l/MIN6qn7wch8yVDamiRGschboF6+hsK4/ckn7LawPFurygtXrpryXb9X8qZoR6MAaJHC5HPIUp27qFcdGjb83meuJZlOdprKVtch94ZKvzh2Jc3EhywFMuzjap7MoUfierfwBeiBICrdcbKkN0eoIz8eXAQASpucAg27JmQp7EvDDl92XIUiZKWBQEGovwKB0YEZbujmZgAZrhi4wlMvCuDMzgifoDSCrdK3kmMcmPjc/17Hn13zZ4VeviykqNGKxX7y9gQZIMZeMZSaC3CIRenTkbFdAN0pXW6BAHckyo7Xl2whsE5LhiK3SZjKqEjXHdkxAOo/2FbwjKHUqTqz4DnjivZl7J8n+7eMXA698HNNpN7VLwucwkDB91ireUdnZHe5l6LxPN4cL0kOuhrEMRgnF2RJqdlMv5rOi339TH4xNMBxC6dqG4+A3sbAnlaN+gSTHiIGzMtej3p5SQDsliJi2LLGz3luMAe+ZPto84RmDJSpatlVVLzqzKLX4bx+k1nwVcs6ic/L2V10UjBEu3WXscD8FEBBsbLX787c8tOg8n9yWBCSAymfW4GomwMr6m0sJ12mzpeoBz6Foqx+3wHvQvHaLOcd0VPEpHMu80uWxYT3FUp4MbqQpgl9V4VcsuEAAjIVmOOPufZjF/RRdgmsKqDn1vR6Imz1vBT8FBcyAWdxzrRaWD2n2m5nHs0yV335XRlzAA/HMKjxAmJT9e3uDC6ePLwTRF19SZBJJI4Dmpi7T46ue9hyRmipFVBSQL4+Gq09bif2pg+vO8IMaDQ3OatqLv6kc1OzVnfTPnBjSG6loTlkGrgYnXmBkKgrIOB744LzXAb0pzpuNVUPu83uIn+hGe9+ODWEi5hHFI+IM/8oFCCAB/KYRAlIVJiR3NYVHW/7P1TwffDKdsFFBBm6kFcOvjq801kKs8RoYg3AfXeN6D9XmKQL1xTgmGXV6e3Vi7DV0ROutBZa7lkr38jF1WwCAI+28n9x6jaTIOh4QA85P8hrdpYbBlMfpUhUPKHvDMy8MWu8j6Jr/pe4pvql10Ej7xwJ1U5640TqjsFfrGOXe0Q4mhL1/Dqu4FJBrSPNt3lcBJpa9jfi4fOiEAW7dqzEbJpTG/aPt9FDY5fFf8/J9rA8qoZUeyzQN20clBkrok0wclndCCDTKzAiNDl3t+byvVKlvnKoq2id/QA6coqg4S1YlCCcV93n2sfg3UjQtAlTlplhgk10nGPQF0oQELxtYRMt1DLtIGgkifYjyzs59l2jWEQiYlIX2yAONrBnd9FHvO2xIDxwP63RoPyGKsfAMyOsMTYnis57NpeH212zn+LtWbklaVRO2APRaT8zR4qQ0kxugnZxtBUJ/SxtQhHN9oQo4z9zvW6Ru2LYmOts/DpDwt7ss749vaF/RKxL3VoT+KatrheZmSVQVIReI4BqjQ23AAOIU8owfVjbFdA/KTTIpKyLCXozwMjW8eFNHk0W6gsA2UpXkvjfaK4R3uBBKgt9Smi++79qs9CbUoeLW/XXdvGoTfzVQxXCHtUeDtjIkSaKtNuVDnN2oyE5DMA4U7ujUn1xkP9c8gagirdKlfHwlYRUwuhi2hZbO+esVFwNpRH1Gxjw7096CvERnGe9uS0CJt2EWUXO/aLvv5ZES7RLZeYJCdaAg1YOEfKe8IeH92/s0jc6BI9lPPO0rDUvKVomMYJKrxIftMWeUXeIa2OIbl/7VRIlgUekbyID6wUWSO/rBp9l36bApAGd85jYkQQMZqNNVcCND7s3RmoXn7aiDHjAnFzMDIxJ/g3tKZ0FPd6XY7jScpm2tHuEDox+Y/krN9BHPrxUnYlS8kUVK0TGDMRiNtun67SMyyu0FjpJoGHfakbqwRA4rKAI0WAPFF8fU8uAMPMdqaOLhZY0IbFbnBQHrxbHSVKthWbC6cwXuIzFNB0Yrj6Yjzb7rkGFFoyJz/AxQsEN993Oxh9qYCDkhB+qBOA81/cZ4bQUxeQ6UcDJBwECQVQdHKDYbTaofBOX8yYG3W4lGk0jHp5dG8C1fFd3tIIFAiskLl4gRiBpGrhfIHUSeUOH8G/B4wQg2sCp54idfmk65fp538FbmdY/8zUVQzVgO8Oq3s1FsNLh1RNQ/BmWSCbznhNVOmRFwRRulfOn2K+NfVM7UaH6tQH8xCTkht8Z6iV74i8cmSdbEwH2r+S6cBkloCdRBc3ytScENEyR9WkL6KtIYfAqcaBjhj+fCzchPqDligvN1PUlspBTDkMMHSkZKSIuWToLegGyFV/EZ+XG1dv1EcF9Wtd+QFkayJkEbd91hmPwNpEsZxXz1Bgjt1MUx8TrS1teexyoGGvcRd2Usbt4cEBfwt9WbD55zPOpgHCpn258h/vtMCjHkTBpPWB0R6ioV5E/lWmknQW9ANkKhkNxo0KbBR3dyA7u3gAQ4E9E7WHDJDYIvUtIHdr83FHBu5H6YMxnF8EOiVJ9sqpeJMDGywZ1n1Q4E677H1KwRZF00NpBEoc9HDJAiLRdqBjfwCWrR/MIONVDY/dxShnSjLVyROT9Az14nL0zWbjiHm4lSO7n7+FdhSzigUNQsVx6FdWDk//AGT9B+oJIx7xjKWvdv32txPwNEOhgdqXjwlW2Q0T3xzDxgUTO64g4a5dI62qEWQhQz2PdhN+STaRWQF8i6iEXnusIOQdIEiHwiIXXPbtyaOMRTkXHhUHfCztv+PE5Tu3hw0QzUmHgm+lK+YTRDiga1TaWcoUmrKo3A8VY23+gLsSRjqsqDIlNqM9++ZiGRcNSXSFAr1GZlS1P5b2BvWOeKApTjMwOimjlS0Lgf4Rpfh8GWEQYTywfwdqM4mY4kk0SGyBBvvnRoLhKL6HZHBt6PxXQq2id9LZcALhisPW3XgWIOcmDCItvPG9XbdFarzpnQe3I5XLyO99Ky4U3Nb310xOQz5awMPO9UJVjop3wu6Qt2LBB39eFd3OkgldK5rbGVVTiZ78iF0QMYLsLFDPNMHxqG47wMyFP/cVayvN4xBgzcL+42X+3vZnNAa7isB/lIf+OdwbuhEyaXdxSAlhipTjvRu/fSXGIJqmSodnIrEeM/UzpxskV1tM/s91Crd8uDA+cRLDFb587JrVC10uJ8c7SImTFlp1Vltzdzfe+ezvP9fJdOGnnH+ijDqYF9D9/4BFt7pf7k8wTPgQUToVEC0nIEfawz+ka4Gz1kYGq59PPX/JPzb4nHRXbuXY6Jm/anpXr7Hws1sl4Lxge8GxOBqn+2lj6KIYQHGj625m5qHBsq+pMOyW1DaEANdQZe9gRXgrwFt2NQQADQYd03Ew5lmcKyd0NEF+sT8NxP28xaxdHYvyv8PTQ5DJo/L7BxlqbNTFqjak2sZKjpB7yJhoagfE7EU/NjdD1TjsHyFLnIqcCWcOJ/zpS56CzHn2IiiW2k30IS91DVN7tlQqzqIfAiRdYlkW3SOF/vaI9ozWuKmRQtiGvztvsHTGXtAZa5+DjNSJyH/ONP9YlkRK6gWyVfW6eXDkaO6J6yBIJCee4kR27eBTPAtS/C8EqlonEUEbn6ljqbmR71nhZGzxPE9upUrnwZa2dT0MUtwcls/cGYYhVY9FQY7J1M1lXyKXdCzFHpn6x8Gh95OHVRsuOyZbXCObrWGZXbqTzm6JzExMHbd+bH/D3dS4CasmMzu3xc0kgzu0puvZw/rZDfyULZgYftEz7PfrdexxyNQiE0/KN/yctxOjbZtTOENp3VWcuwdAcsjcw/WjMuA8GFsPMOUk+KmQwjzHQ5QqlW332k8Txia9XA2esjA1XZ+iiVm4tmd3ZK36STaKFEiDH+bsYqeSf1+ogWWjpkSmOrmLrps1Cp3X7y4URMFYyHFfdKtb+4djE8iV26YiBqcSdmFevArNDZsfo3m43XEKYqjSqZ2u1FB6bf7MK5fjxkKl/NUhZRxqJPowuO5EWdZs+phMMxrrqNyyKi0t4iJaD31OqhVXs3h39aMcDn5iQ5wbO8guXrSpjUNItjX13BxGiecnOGiYowSiFG6mox5o+kk2ihRIii9bnhrShxj8fKtUpHOzsu1rU1aPRu53Gk3hzJjB4CYHyFWoO7BDpYSUby5EY6hnbSRWt9LiFuPvLUzcCaw1+0byVNbUU8Vqmft0AUbxFhFT5Y/Xmmd+JBR5opUJLs5g+a2kEhC+eoi8mR3zEfWPZgwQ9KhWKnODKC5sdpi6bhMngHq/6YJ2aHaJljEy89T/K4e/eg3bLf4K+usnxc9t3ys9H8oX/kyt6F3YNFx9kkwLStm3DidKQmoObE/be1rG+JpqWEBzNu6q10oZ5NScS1eOHhcZ49Yc6Zhc1BLyOsXmwSLGG+DMXRTZn/d+YJIEkN9+VLNvXjkYQIiDH7UnlruBtDa1dEFsehfoiOy9/fSgewtRNhmNsJhod7IDaaa3zjk+Xpa+2yjk5jIoNSl0FqskekYY4taZw60pCygVJkwoJItT0s1hU9qbO3qYsHCI37Pa5zVc4qF0Bw9cJRdh4JUp3YDyot15+lGlwaSvwkz/o+pTLHodA0CSrmbaizuGRWIi6tL1EUyEMBpKyYNI5DqKx5yYd0D6AP4IH9nfcsIdCbiirfWxgYqGTsAnR1pmpuEqYDuTQpVhrGVgXPkg4JEIA8STHwkdGr+3eVOo3xcPHOGgDPehpBDPyoQMAea0yQxYYrlqcQytLDcMmgvlC2xRXkTjqrSkV5llOSdLTqQvAU0sDXY0q+EfqDySbs4Ebhg1xVQfhmDw82WAy7olPFqWXJPQ91vBrS6/WH1tMziIlHUAGlQujelUVbROqI5VREdzBXQhaF52VxZrVlLit0bxaeI8U+ZyxJJc4anfxWXMRdW/3TAYvwWACvLAAnZzSp6BPn3YQkZ56P9GNL2ZsytyQ9GQEimCLS+Ev8I4hcVMZJt7hHjxQvSxo6iKhhTUVCAgYKM/xXl5ciUXjbT1OlQ3r4OM1InIp/76/R1+tN15ZJmka4Gz1kYGsXAlZiiAhjvv0ZIfhT5iIHbevc5EKMxbrgJdFrwEibJ475LzkmEGkKG7+i8BBQ+RtI6FZ80/6jB3kIiMNdMAkTHke5ubQhPJICmq9bdjq0RALCMvuY/dSUTSrDdHJYGe6A4m3e4USc5Bn3pL29rWjmOm86fX4mFz+giWMLFCr8mkQOFvh2+UkPs/yjAzrdPJc9mOijnG6CMInzHytCRXAIN8tTUonEhMvAnglxDCghAej7dtwlzqkr6cbWdjALM/5SS3I+dHhlkKiBaVq8vo810cpSYMPRsTvJ3FVDNI6ujhSCBDCXJDawYb5WvaCjUpHSHrZhnvIH/U750zLk4+OYwlB3axdbDxwuk/VofsGt8TbSyRYFQEPuodFIhkjmn6f0czQVacIaXFD7nwvj2Ldtwa4+tShIPHwxsRmE2f6PDknLO6qhVHFHb907UzY026y8dgKmjAXqEiCqeyLZTqnrCUpVUslPpppHw/bQ6BvWOeKApTanjkYQIiDH7Un0zLLVCVaJ5fJrk73fKsQ7x6sY/gk++v8FLkxAzftK8GKbCugSyCTIItcxvMD61lKVSm304dmw0EgQPjqexRWjGWZs8ykSJb52XVmcalP9lVrBr4wM2R8izK0sorxWk3Xm8bcX4HYeFUjCwC75c6MISSrmbiO1w5mqWUvIKdRvOnh+hbgYl5ZgUgHCh4o/ZvxrhoZJ6SLfSkbbOCLXkpOT6e8NxOazg7zMUXhXiM9UWK/4N5X34MjQa4uHjLCNJ9IoLb4maURwoKmropDCrwZQMuXjCYnPyjNWAJBp17LukaGI1n4SAuMDai9CPfOWfOqR05HBiW/xRG1ZFnzD5Fq2hTyFa/O6hdXPqB74N1w+uTaMCmcTnSQnh62862tysD/Cp56NeJMyEEFdpVCoKpNE30Xb8aCkGVZyqhLlxO9biy2AluDT9n5UvdxURE9Bb1lgYoAAAA=",
+        "alt": "Đồ thị có hướng bảy đỉnh ở trang 69",
+        "width": 403,
+        "height": 380
+      }
+    },
+    "d3": {
+      "v": [
+        "a",
+        "b",
+        "c"
+      ],
+      "e": [
+        [
+          "a",
+          "b",
+          2
+        ],
+        [
+          "a",
+          "c",
+          5
+        ],
+        [
+          "c",
+          "b",
+          -4
+        ]
+      ],
+      "directed": true,
+      "source": "a",
+      "targets": [
+        "b"
+      ],
+      "caption": "Bổ sung · Phản ví dụ mẫu cho BT3 trang 76"
+    },
+    "d4": {
+      "v": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "z"
+      ],
+      "e": [
+        [
+          "a",
+          "b",
+          4
+        ],
+        [
+          "a",
+          "c",
+          3
+        ],
+        [
+          "b",
+          "c",
+          2
+        ],
+        [
+          "b",
+          "d",
+          5
+        ],
+        [
+          "c",
+          "d",
+          3
+        ],
+        [
+          "c",
+          "e",
+          6
+        ],
+        [
+          "d",
+          "e",
+          1
+        ],
+        [
+          "d",
+          "f",
+          5
+        ],
+        [
+          "e",
+          "g",
+          5
+        ],
+        [
+          "f",
+          "g",
+          2
+        ],
+        [
+          "f",
+          "z",
+          7
+        ],
+        [
+          "g",
+          "z",
+          4
+        ]
+      ],
+      "directed": false,
+      "source": "a",
+      "targets": [
+        "z"
+      ],
+      "caption": "PDF · trang 77",
+      "figure": {
+        "src": "data:image/webp;base64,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",
+        "alt": "Đồ thị vô hướng từ A đến Z của BT4 Dijkstra",
+        "width": 436,
+        "height": 195
+      }
+    },
+    "euler90": {
+      "v": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "e": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "g"
+        ],
+        [
+          "b",
+          "h"
+        ],
+        [
+          "h",
+          "g"
+        ],
+        [
+          "b",
+          "g"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "g",
+          "f"
+        ],
+        [
+          "c",
+          "f"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "c",
+          "e"
+        ],
+        [
+          "d",
+          "f"
+        ],
+        [
+          "f",
+          "e"
+        ]
+      ],
+      "directed": false,
+      "caption": "PDF · trang 90",
+      "figure": {
+        "src": "data:image/webp;base64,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",
+        "alt": "Đồ thị tám đỉnh của ví dụ Fleury",
+        "width": 464,
+        "height": 179
+      }
+    },
+    "b1": {
+      "v": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "e": [
+        [
+          "1",
+          "2",
+          7
+        ],
+        [
+          "1",
+          "4",
+          8
+        ],
+        [
+          "4",
+          "2",
+          2
+        ],
+        [
+          "2",
+          "3",
+          4
+        ],
+        [
+          "2",
+          "6",
+          1
+        ],
+        [
+          "2",
+          "5",
+          2
+        ],
+        [
+          "6",
+          "3",
+          2
+        ],
+        [
+          "6",
+          "4",
+          -6
+        ],
+        [
+          "4",
+          "5",
+          2
+        ],
+        [
+          "5",
+          "6",
+          3
+        ]
+      ],
+      "directed": true,
+      "source": "1",
+      "targets": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "caption": "PDF · trang 80",
+      "figure": {
+        "src": "data:image/webp;base64,UklGRmooAABXRUJQVlA4IF4oAACQjACdASrkAdkAPlEmkEWjoiGRymVgOAUEsbd+Pkw04U9eNfKXTYdiDJ/tD+h5/3JPfLIDszOtf63mndI+dv/beoz9Y+wH+r34tfBj/b+qT+7/9v1Cfsd+5fvYf8L1Sf6j7QPkA/rX+F/+nYYfuz7AH7Pem1+5Xwe/2H/m/vB8DP7Uf/z2AP/l6gH/U60/pn/We1H/Iflv10fi72C9cTF31C6mXyz7Z/kP735p/3//BfjX6C/jv7T/rfUC/Hv5H/gPyw/uPwcvMOM/2f+s9QL1Z+df43/B/vd/ivSU/s/Q/xAPyy/OL4W7yL8X/0f+B/evgC/n/9m/6H+e/bX/D/Sn/Ef8n/J/5/9ofaJ+df3r/m/5X8kvsG/lH9T/3n96/y//1/zv/////3jewf9yvYz/XL/lfn//9yaXbB5Vtxde7YH2E5nkLwtlAN7EmB1kwOsmB1kvryotuXQwxcfwagikmXnWqrnAqDu7kPenw0HJMpARxAFIuErq7Q+pmnxAR5B43TD34ZeL85eZF+eVcm/XlgIAYwLCmPk2/DD8ZzVtdQvP9oOYuJMRgZ6oZZDK40OGHDwRBRSp99tOjvOZNQFGHR1yNsnm31OmKjXNY/S84HkGa12eVcm/Yyj4OU8vGmi+nR+Q1nkJXRB+nnFYHh6R5X7yRn+Wv4gOxASUBg/t8eTqK3rU4jX283//ZTHQOeO5Nft94ABpxcacnv370QhPSvwivMp/DYJ/mITjZN4c8Vra4UvYS/99ITrif7wasrLOPFcZz14HeeS46+/I4wTxdWtb2jZIL3wpPhsL63JXI0mHHNK2g9G80In4JJMz8wFNepq5iarsuptEFTfrCB9Zm3uG5LQdc2MAajyGxriYojxaf+fAahlt9f1VhOFYjhLWzaxwOyrbDmNZMWd3do/2k4mcLoUBvcolWGMX90/HTzoJMzGzWG7rB32C8PEOBBk9aRZsGkiPvbd8JfuF+vbH/KGayCpifKj2r9sy2QVwSsfhiBGGdLfde/OPqzkv1ciobNOt0y/RnzKNFCMsmGZF6OJ+GYeyHWv/GvPsCXLl2qW3PjF1Yl2ne5fqKpwwL8w9IP+1MYJJmS6HcomadJN+vDGs2HrqhKCYhRgXQnhBKmbcD4oDX4EF0EvzP77kwWTx115X1Ub2X+htqZ3KuTfrkUOs2MFkAPs8ijyOxA37fRi+qa1p9TiGc3dv91h6ya1FcJf/8rGJHwLCfGOQc1hCYe4uRYofULglnexsGprKmG3H/Tw/GYXJv2OB0yrAJW/1GwTc0A2aiWwolPISPJMLnsmhqk4N1W8IMvOsk/6bJd6BD/+9CODky1PfxdqWRiU7XXrOdvR48NL7PZ05nRcZaLjLRQSVRacmuqEXa2wagMN5VLNQQNQrx1J3U9OvKCYv4GL7hmFtWLIOi90jnWes6TzrTF24w8WIeWZ6yzPWWNr/HHCMuK/rv+zugfUaEjPObnLB62FxlouMtFxlouMtYHKRnTWTA6yYHWSQAAD+zrHfxzyJ1snF//tU//6qf/9VP/aWAYpCpLvUOtWEPHrBvxi+9h45Sv/8gReJbX2lbZTff1mj+VJtYOEIQEQGOUJwGcC7Yw0NM//Exq0TzFPCk1QImrPPPCTsrilDMAAMtaDLGK5nKgsu+9p86hzHnSfANOGklEvBXoFBfQZHuHKoB3wykmRIVamtEm6J+DawqejyT6tQREBWIGXddCGBX4S4UHPhQyvNrsSH5ICAyFOaTCRUXLUSQHsD09ftWhuV9hiu65kI5cH1hYKcS7d94tt5nx3/9DTRzMAzhdm7d2SPFE/wm3G1CY/3RODvVgTR/dp69lXRj7g5DgE6msJyVuCPjIWsUmrXoxg6LS2K7e3Wn2FVhvmvvKNuNmXLKGLe71KumsOu5jyplTF/8580LzHsNmQthWMlsE6MSWctROb/5/lfjPUMRKTsP1pRFO2s/5echEeVHuuKEkTZeKAKnnUCZMI+Ame0jyDzMvFgRwIOvCfB0vbwp8tC/gPBpzlKdIjPgwOjWHb0U9rOeQcuYpzC8aezB9iiW+GOiGJ8J58h/ABsGObvf/mVKfhBhLNvg9HXkgW6Pwp9WXK/JANLp2B1IKjN33FkT6acoYo072PCjdvY8S1hIQpAttYc5OmYMKH8dDOWLeYjZ9vo8yGjpoISKM8gZmPlZkUzey1H8gQOb18u86vqvoTsGUAdaqwZHUjZa9xeOlwGyi7eP1E7c9+Fin5XgppX8NWn/5us5LRIkt8fu7t9tvjLsq9uFbX+jnCkgK+vHGS6bB/3e56DvjgL1bGNd2DfjZdEs7/VROlKhfhvcip6TQzISlDZExT53ivz8hr3OVVVS5envFbU7sGTfAQdZf0DfbO+JHAZUWgLhjVrTZAwSCjEgePbSRcleZHOOGDaCM80xUvKXqzDAOsVKr2lITgKfmaJw5Sbjq+SciUd4+heyoocPoEPS7s5XRV/nSH30aYioxpE7hXDBI+ydoj5XoKP477CNiyUvO/TwTnFmkJeiuBtnGpngs/SkisdfHHZC62dOtcW3TRyMpLw3IpC2dTvt+c3HGMoqHuIhlpJtRqRzohvGHTlcc9lr0x/o3GkWTs+p6NG4C4HTzo6ecxTRbdl456IP9o5wvLiS2Af7nyI7+0tcAxK1heGZFfWQAf/L93yfl/k1Hojha6CwVyXE1GR213vyNM83neClolYPTAH/XpBODHtkSdUHR2GL1LTr0R3+tlAM507SC4BJx4AN2Cm6yUeIRr0fPl+IprcG5J77GAXpCacip8bzaupm2aQFjbH4/qzXMBHXQJ8YmzgYphMwR3yUvPsUtnEvZJiCMRNRdKZbgoBlJfR+eSshJ5FcNL+EGkU0Z3yTwV56bjCbAvjA8pA8kTtOTviAhjnwblyDatdhouF3z8doh7Q3kYIW49tzKBbsU/bG24+wgRbBDI1PIn35S0HXyrDqpQPR5oYEHj0g5P1vXCBUpeK447FFyY7kJ24bJro/BTo+JY3JXb4u9ngCQ3n1rItB9nvZJYshxYNl/dF0pUFAiV5vUTjAHe2+czWoLnPvoiNjWhBvffwDDBVfP8bp+4d/AzlPiApZPI19LiK/BXvqR0e22Xd7K6/g0BnIkzm5QhGWOQ2/46TuQaWUTQxD6aE0066CRA2xcroo0PAnUdf7AI0IKRvG5gDcn41jCG+gI5tgG+mhKfinwM0V3zi2Ot38Ac9INVIDoNp3CsNfw9cCTD4JABqEOiWvJOl6p/lOCLSUXK10gwk6h3nGS8Es9hA3xPEjyF84GqUexdXpyoFEM7gbVwUI2bMfWA5s1uvPMfuFbpFbZeDXAxn7lXaW77BdQ78pDH6pmlYzy70dwLK9mKy4+EJv50AXEJsX0XaOY7ZTzhxAWkkRvdbBlGct1nG4lGFBsxUjQtAZJ0tBt8ULsot7UgTWY++skKuQQCz204OsUJd3qyF0Z6F4tIbCA2vqBA6tcI3KAewPg4+QJeKR+kj2yVwp4JkLXMsZGHS9Nq8YGlJvsSPoFeDBa0WQtg/ElmznOV68j6YtM2xB4XKOzmHDyHC5Nfr51Oq0WTGTshe9LFXCUkZHTdmcphYErVnFfvu3v752IqfNoF5fqCy/y6i60e6T6Q3fvTl6iRzMbXTvnnH8R2Jbr0qRQYSR/eHoIt2G1l+zHg5DZvFyAlcptEOOyHPaCLz+ImAAX7VM55y9m6XDUKtGnTKojL/BZdCHQWVkF8XPnA0jgf3oC8CZp3SC6a/ySG8YpDcA+WhkCkd05bhHNOZZGPRIgPxwCENSwd4WCtQVd7hROk46Kp2/89Aa6OYRAHzpsmAJAmZPn+QfZe0SsHRTuyHBf1cpfi2PoAQmUPpMrbU4uuwGj1HKBOYOBNKSvJ3conxXhRrCS+Yk4G2EYAxUIl3VSZA6bUCHWZyQUUIkJ5OFctkUxbmU3CQyPjKRhy9V10lH1aiw+E7kYGszB3Ir78fAK5G8UZkfKRRvr8QFc4XqlkAk1xNfQp9urZGd25O/u0KZMkJPr3LogMsTPBVzeFBbDER64IqkYAMoVmyjdAIPg5GzvRhCZ8hzPwVxnd7j6DL3FwvfMJefD5VKxSVGi9naDnHfURxVgNALhTz2WVBPGtzhKHu0l9IAmU2KzFxP5NQidnwQh8A4c0jQKrUCuuILnV+KlKzUerBH+PwNs0zsNs3GZ+OqA777LK7mlI7kH5Ri0/hQwCIwS4XE1TY0n4y5Z1GnjabbSJV/GuyAEttYzYExitahLu9Wfd+Kfu7C3s+BahoF89QK3cA/9eWUhs71J6HkFVjNDVvywGajzLnKOIYRVTxH8lq7pBbejPUzf7Ygh38jNYTefKxvWqly2BmBX1fHDnou6KlhK9m7ujauOUmFv0Ax7TJaNZ3B76LQZgceT7cyYc5yqIeA3nKEq7tY4zlRmhQfLTOOTTL+pvuSS0VZ/Yx8jXUTgryNquqp4rf+Sgvd3Ts/TNNFKxr5dgZzI1dDNhPa981MX4Zn8lfnjLW2SVJRuGugVhiYUDRg/HV5jJYDUbdn+BPEiVMOpavmbyjAVU6hPwS/8NZmbHwlbu0F8U5HKZvl9tccLJTTDMJKeKPEuQCKM3dcA6NBQnSnuaDZhN+ThPFyVvvPWOUmPihi8OtZiI9wBEc+oi2CdIX46VM0XJSrxaQFPh/ojmfZYylcRi41wp6vUjT+nTeS2o8TNTjqoJeSqd0tkFEdk9S6/v/PQcCNUQ/v2QcPwdAKJQWU0JiA3mhtWAh90qgEAaaqRfhf6NRP1sutHNAQPJk9OifSX/l8NoEdtlhpaqORQ/QL03chb5TFOP3f26LECWrGocTGgDeArlR87xSCq9FV0zDgURjodU0zTwmCYEv83IFWmfyh8ZqoeepGWv4uCgmGuWzIJq3musof8doriG4vnrWIAdFYdrd2aM9EVM1XKFpcDwAbT5AItryf3udO/CBMgUdTr7vNiRNqzL6FpLrojFfyEEUckWsZZ378ZeOwIJhMOlA4H+EwgZGJUV2okv55XtHk5ffuMT1T1H949RlVbMH3TYqsHAhbdjtldOFduxF8Go+iBwz02xWKms30T7/pO+kFoqvPP1jD/ge0Y+fmFJ3LUbCLQCOx8n/SJnJtqec3t/GhQfASwASeRILIieN7qtaYKIzHqCb+RybGdDGxSffeRy4O6JL/CbleUaj+51JUEttKZaiOeRpfyxL4RmDULoCHdJ/V7B948C4xUXjvctuoPgfKhQZ4LAEK7fg/WQAheaNXvbqMEoBS7rd6brfyCLupS7/gM3wLu2rsjRDDyIZNWyRv2uAEC4ANaNe3aD6u4+k+vhhJKpW3Bmx96c4z8xqIRGgfH4fPYw/o/lx9RWVQLO3fn9Xpore5bvzSHtyjuGKpQMTeZrw0f340jVdmhlz/lq6kOMpP+w1GBH6t0uttzzRt9gWUZm+M0c5RavoZgnk7598lK4N2UIqOk90FyeWmDd0zzE17b78BtKTvUrpM1fen4aYFY1tO4kwdVugHVe4BtldgGatuizdnV1u2bKMX2d8bA5kAJJvu7Lb0kdkjnQZUkqUSD66iIR5Z4MkHa7b+AuXX54t3hieajJ7B9KiwG6JROXCbiTL4Of6YqON9v5cwMjI7OvunGEZ/P0N9pIa6wNNOpuaT+cFGV2hlKddnpYAG3UmBckNxbGIpL8y99aBW9DHByCc2n5/8tDbZF8rdq+F6e519RRjLEBA/De3pJkmcU1PsCocq4o4aIkO+LkT4nIcAJxNFXGvRzPrB0MY1321sjhYHjPCUynm139Os8BGVZgi5s60JAEgABVtNT9CxnbizGQMj/hwrXFinXJSnOG0CEbzS82mGuJF4EdIaAvx1ga+hF4zYLvCh/O3kOsKNw+yuJ++5VQABPQX7KFBPO+Ti9BOkluRauSN4SrX1YNaCm8rUaY6K2q4N5nhdRc/WMS976DgwRz+pPZFnNLWyg37q+Tn6L4k6QJtETPCiDQ9YUXe+1aslfOt+6yukVI+Iz4NbnE8AzszxfUh4Me1aMu5ghPElr/praeW0TsX1a7B9/xuiV41llRDMDhWWtVdZwCq+GP4wt3kKTCfKXXtU8Ipg5JIh6RKHkocC/sOk8bLIaLCHzhSz2PhB+oc75dgjHyXpdM6v9d9uyF4z0saLLOh8SsVKiROx6tGlTc/3AIbSlzMzU08QHPQQC1xhAaM6qxQzUQJfzFwZVN/Rp2UIghBCvIFG8EpmRaReAmmnnHHI9Xv+JOFNp0B4KJ1AQpw3RjDnjW//eoucMGTFAKxsVjKPQ0+BmL766PUQfWSpBwBb/OZndyoXYIpu8xIL9GamhM0TJE/q+3HcM+KxXpzDRshxFXVeR3Mtpa0HMvB8lxskRG7Ng5m5ZD8QUjQy/k4Q8h68AiEljAtft/0o8MnITX1Iari6/AVf0gLR8ctHN/fxtCGhGrD0jraSz7EUQjkapLePJRHnd07pCBf0nzdPnQpa1lkkVTCEx3p/JEMXdhkiPwW324DYFVz+600NurrOH2S2K11qaF/KX0NCACuflq4ciFxkFDEF2ezLjen3S4fNWiEqd+sQsUaiHnbRG0dB9crGk4KpyAgA9+fkeURO5o4g6y6pNxXJEm98ntkw0OQlE2Scy4F2vjO7jp5ZaAHNK+wuvzQ34PSlloR9EQBgZ4rW+RLfLpi5kwuPi9G6LPHY1O8e4LK5YgXGVkJfeYyznavI845BzPjsKJWyP75JApvnyEVggeHlwlg1WYB+JdZCX/9kdHci+Z+J0UNgSabSfjTE+efAC4WatffXDY5Gmw3tJHWuRtqOFF5cVLGP3zpRDo2a0AQBbtVLwoQ3nr68/h/ImVIfaxXXvf5OqY9O/YOSnAdgH7elK4/shlgArxXR9SlNLvCZkqnVYZi3/DQ0LTEbeDjb5DkSd1UeRMkzkxXG5YkAdBlOffOEbqyzZxDeylSkvG/r1qJnjnWFCLC3Y8BwNiLzt5reMDM6lttSqu7zlJYCSJufgB97ZCHakNyM0/hFCBEJJesYA/qO4DB/tA7T6jFOczi9zEK5DRmBGbBvcCZS8mkDwfEs5yBtueew9kZ6GqQ2RxPJ0EhfEB6wTBpJLh0yf6NakyQsAM9xxiqlSu2XvsOxxfkEOu4/WwR+/t36W3XksPQgQLblS+ziWJea0ni7Rm5rPQ33BU5bYy1HNc9lJ0ajLJvMIGYtAADvwgIIyZvHPrdJWUc25NQg+Zh1W1/cGLMiHRkh13EneHP8pCzpIb8i3WbL0BwtGvCrjEOKh/785wKSikY6wUtx9Bi4Uv2LZMWU3Y00e//FJloIK1Ttaw5+OONJ4xr1NiHNt6B7RFX7eo0uYFSvllJXd+oM5aJlG1lfybZMgjWaNQM02tDCX4xA4Q7kX2LMjIeQOfGEmF+wQffoJlLfD3Jpc+kJz4ARfwV9c1ZDijy5GokVB6dlKZaYEy5LJcFfgVt0VDvOZLgW/63dlhXHUybj4zu8K3EqflpEzjp8d13+oIuT2Oakprn9j7rJlcKSjtPj6aBQqA4165DpSpQ2m1frmGolGBoG1/sfGw9AjszAlInpoUSwReZJmvmeWLmDumm8Q6fJTYHHNRe9MewTR09Rels0Zeyde/d44Fx+W2SJcpL+fObTasSmCSI/DtBCsz4CrgnIqnbkS7mL7qTxAe5SyretCdBmUillCsB7DyfgYUhUkmU7O7b4pRqKHxmS/vcMHAGBhrF3d78wwnIWCinJwWbgfdvkGjNwW1DC7fxHGybiT+Sg5xehPmQq2nTbRBX01io+C2WjpFew3GmNj6LBy30ZDUjTLGx4zD3FIE3DrHqcKIK2VvWX7tzKJcif7lGKdB9/xLaWCjm/ULdZwQJemZx6KICA4Qtrm4vpuIPXaYOlkhYlqU5iDjT7w3D4EFb2hbuSr8JbcA/FqW+xI0nj+cWDtUjoLUAf8OgmgKU7V6QEuaKagwwGmbc8DmOWMMM0AUjSW0fmho7VcwGHwHgLtvRxb0CrX8W9fiLcKZjvWF9/Oe1H4NI9HNfxX3suneSymMOBk8Kj8vufEq37olPWXxhqj/IGODwzEmn0rdH+54evRLgFyQEWXZbYrSMJN3sWFTQ3Z7fC4WPGQmQJZGOWNUrffHi59R6jgN4GV8AiyHAo0gFzIUfGzAeQyom3LWMiuWj6SNoo8M3o5aNtwIaOWkzkAGvke51MK02hVBg548aIck7TpXVvMlEnTttrPon9SpYEFItz0ZyDTXfS9VF87PL5dSlKUbhyur13NqIeT7Xvzv3gTTSbn4V67HJFgB86oR7qb4SQpPbBRCCbcLQdF+t71cLB34h3902bOqV587sjrSe8z0hFRAFWQRix981zrzfkfWg8q9v39sDjDYMR8ajewMYVaDDzvyIFcg+qopOiMkZmcAhuXX/p2VSYmb1WoACZjuuFiqBVtDPSvZXi4tHdK2EkWszJHpBsFieGWXdRxJeGEYzKvBrp5/WSAyvQKKw696/WpVMwTVvAX8+fz4eVB5ufjJmesNamc7kXBxffgWFdRaiCEOm6YWMO4peuXC3zjX4DR3oiHKrs6qslXU/rL9XYq/5SIo/sskPiz9pYpUuq0f51YCjqZP2lFqK/jOSr5GWCquO2Xuw6xT5p1cI06r+a4hVeDxrW29pZP0BOHAa0Lx3tr/w0EffquboZkUlA/q1OPXnhLQfSynlCZhYpgX6TclQH1wvZR4T2G2mNph/mHrPr6qmRVfxAvuUbjw1OpWB1G3XN6qLjInZx49rwAXSP4aGwaKjLKoVrqL0qAzwuGp9tFIM96HU5k88UYQR7bMe+dJaZ6TGZ2LZ03ESNN3FCe3KO3yKLRhKLPeQ7vIm6fFRAH9oouIDideGSNOAxcAIYIhS/LBJsONnVO/bseXtuAZZLzsgO6dMUiSu1wAfAWU9FjPidlQYvAQhES4/HOrWx2yLAXeTbFHlYWN89HmzWnUStBKvtE5SzXfMdF548EZizmygvAMfqUZc6WKlMXFaScvLYMGBWgczKBdPXd6vqhYJZ7Ry5sQ2f2jrBIu9AZbYV5BDSroQAJcMCaByiEF8EnanAqzTl8r5RWQLfDQZ+UKtuITiP+nSk69QqG8Ax3b5t3rvEcPLYpBvXL2Ozb4wOUb0fqq9tJ3cquR74xAh9yiykzbwttfcEI2sOF5p7zgCVUztfa+15M9kS3u+eStuvAinyUVNCNKSb8n4t4P4mSWH4VRJfd0IdA2VNCkRgnTJoRlcoO5WXwSxnF0QE8CNshv6bAX1IGVqvGI9j4wcXOTwwch2OLuq8M40wpL+s/2xKsX0PJY2sZPpW6vYPDsjMETZyEkAnRV16mZjYaSXni9f1nK5mYUfXQlsCxzNrPZ3t0WnwCyaP5TLq/WEqnkjQPYo0lLqACiIfBOwwqTGBN4RN7gfojZYGE31y63wgHGSA8AqDNxrreiERuqK+ZZunHgm87SSBKkKNkQAGFILy3xM1Sq2dO3LGBi0b7z4EQ1oOf4AQnjbsRQkJ5/ZZTlFzaRxOuYuE0JeyVofY/Swnx7zt1uc4JxyToRpp11q2jL8ss5tP5xsNQv6VIc0LaBLxz8IpNQOlDHJHwvl0NSMcILiOyYkz1boSpbBPfMQCxaIDn7VTeD4BThH3R4LmdPgITsdHvJNJHawv54QuU6Uwor8rP509pjWZR798ZRvZYiec0rQ1xy4i/l4+dwgB3KC6FPipn8UMs9NSdfUUw+vhBkEXnq+7n5/NPNkdvit+ZInBNfOl0PwnqKTNJLvJ0C3PMrEThROZ6/AWcNU3s3TB1dWsCFYsehmXjvPCZUvKkt1CoCHV5dWxGY6ycECs6h0WyQgPI9uTRoOZcejxKuzGJIKh7yGbQxknuxeWGKmMwPXpEWiZX3+nlT8HINLcWZxE9lQDF5pawbQmtqJ3tJtCQTypPpd1U/jt3psDnmiMKPVDNkagSHVHdKfHBgbEdROFOjmscoazYFVBqQdJjVYgb78BoqwltZnJ3EFbJOlOE9e+CC0nFxS/RO9akRPNeqB5h37EUFTLgMVHG7ynyXcK9usI4XIEi2aS92tKBNZRuYeMXMRhI9GI0hEFVwSm71h8xFpzHEyUNRsOs8u+Kr0mulskSBJ7gpuslHj45iQc48HVzmOgWTL7Ivwb/qF5RSJlXkLIXZGr8EdAo/4+xextqk4c+ueI0PnOpchE6hYxB7aLiHH7XWGNvwRq3foipDmxr8Dewh+SiidncYi+A0hfC9tYHzks083IO6Mi/LctP7pj1cpk+DP3eJRfKNeRMwhBxgMniLiDEh9GABEz0osvVWsoKhXrmzJz2qGW+0G4oAExlZrI01Sjw92LOaun/NJntOS+1dMn6OUNKKGU5sD2KpciIHI0pTtEzQ2gSd3j1LXXeWuVx/QV9o6uqkxf+p9oy2IxzX57EU+f00uheH8TbzVfFEt4X6aeeW4MNpzw7fWt9zheekCVSU49avXp2w/fML99ZmmwWGIP+RUl5vG6VSQunn+RKwtE0mczwr2wbZiWniK5FNYXm2Vrb7sCe1dLg6WBWAP1jWb/Vrhc48ZF5MqV2gRlhB+G4FujxuuePHEgpP+7j0OJOOkmUu9dacoMIc1X4Wqg0INdhCQYHxkqu0W3sYsYVCtnkfx7Ao4faRG4qei5f5MkZ12k7kCZp8HE1/SFVloAO5FoeYmPQqqIFm9XXrhV3q39lGBBWgFqRE816oHmHfsRp7lnfBxDyF9AhCbHWrpy8QUa4TXTRmtfIrqi7Ag1vFFyekFWe/nVwqYgI0ZtvGvkDyf9XOKQ56nE5pFJQqeLq6BeYf0b4xtn2TcRFrAe432BCny/T/P1uV4EsUIj9ROL5K6wXC0Q9Ys2+Sh3ymseyollg95gfcZ+Lqs1bGJ4v3QJwH8dhgC7PSikFjCvj1tmL4/HmJOy5X0Msszcvtxgs6bH1d55KWQzOYk6tv2/ayS9DN2tVu0JlYcc9uukGCdzS9SjbjC+6Dh2HPts94Z5g6PvNxliPE6jx33gT23JCb9oqzXt906ImxAy67v+wPF33/CERZi+k5bGlLKbF58/l7YkTJeCSGwEnjEkGp4A/yPKf2AxkiTSQO6cZ6unDA8Phwg303rHE+oRzsDb+OInM4+6aR8EocZz7AyWUoo6SrIOTI7CT+RjUfKA6QXNTtUndumNl2sM1aED3y+ZOZ8+92wkNuBhvPVHVMNoL8GC9oH1bxQ0bC3g+Ar1Q7oREdBZ3V9WGEr7xo707ykUZDTkiuc2o/0Q5R/zyMwp3eD6aT7bQQWXslqEp5xAQaUe5TM+DEBNCBIdadcCb0lvI4IJivMOLcVAP4u/sTo+1ARSGPS67Q3ZH0NXJVNmS7qGKh0sz6Hum6jujFHcZL/PdAEm/AvP67Vh7h8CXiX8N0+q3giWmRiIoYwWNHclv8VBlcICtnN2fzX0UizCRtcre2Y2qlzf/TG3bVYgkDI7mogVAyywaSGAup5dUVVPgOEuCTv01D4ps9gGqwRAG6wMinTC1WWZCl6hHwcOgk+m7EpH2NozCrWABIncbeV1upBEMJ/8sqjkDuAc1AyJlDNESkKuhBDt+dJ6ZSw8yL2b9uviulYuPqWXA+PLFYLUbQ0Al4ckdTZL6gA7WrOKhSDJrGCOghJe1Y0Mi3R1uq0KUXN/2eR72yNbpJOx0+PARRSuwr7PMJ50xQ69mKIUwfouYVcNMHSvN0mmCCDSW2d+AO+PxfIPKMGO2X/YU1LLyvEcdTZoidHCWS4KWCq7s5JdSD4/6vipY4XQ7LZYY30766+PwGaTtT5ge00C1kDJb8wgOJlDlFR1HgUm21a0inEhb88Xd3dZ7mAeY2K/C7gvCA/qtNiYWzag2pwTB/o0urAifA6eH96kx2rDcChlq5i5zQJ6skbL3DpdiCxeDNEyAknpraZU4Mfr5Hh506NYMNiGvNR/VpFR8tV4cxQ8S2fLu3oehY8ifr6Jkw+8ryK3h5gvL9XYUeYWkWi7WKtNrCOFyBItmkvdrSgTWUbmHjFzEYSPbFlMj87b9i++V+Jeq90eBuXgAPx6UwHfvQ0ag7DeC8knF1d8qT1eDt/+oW7QGp+inDjaEzNHBpM+njhRDxEhsMsiYdECtzHlLZADtnCGP6+6M709QAtxubw0JIMQZ1raHCA1tvlSBNpVU9oIvVde2/JQP+kScu0i5oubGtXTXxKKsTFPSFEJeXo08cS3DyrNNedpONwsoLgWbbFsjbV0kNsPbM+wSSH8kyqwdM1ihyuVhTZg/l8hvyjb2bmeddxMIrcN4cCVJH6TYwBSVrJwk1Yz7v3tCrSe4gQTpW7VC/4k4Lfwfh8bKDB5MmMyZUsrGL1va7NMT8WepaaPaz2vfRacQ4urnVqgQQcuuKVyD/WuMTlPjjdyFtmI5FOXVlGjLP3tHQetg2nBSYtTqVCh7iC41jsSqNYr6UvGj8OQQe1QPbCWd2anPWxSo2N/CPvpaOI6/JuRlW4oBzf9ng19rvsxam06Wi3hxYE0HHtOAOEnKaCc87Q8OsMEcORVLsAFhAcZ7uQxXTZ84yaC+rwPofyraxU9bHotcYwpNDB9RVzDqy2grZUngAFZtIuIHkqLuQKuRXzTAP5ASDsXwVF/l4jy7cfpji70T7nV2GHmN+RUhtdsxoNCbMqMKCgMdyEyG/FIVcGGfOVMD2rKY5DYIUymhjwH2hQXGsN1WsmgfuGhGerdETIGljSGI0PBiUhVUHo+FFoRt9CJHBPK4whF9CbCs5MRYuhgjmM7x/i2CgNYOKaTFuY0sR0YDgNeDKHV8AqCdutdJXE1+MCnPmshHyuw5SgM4ePGi98lPOZLMH0EYH0ozqUBWKiSudbvPqPUqJD4CuHfAqSIi+zpkCL5uqedjYtU7Py+hlQHaAdqmvtAxr0jF3NelDDWsJINQQj1WJBCjKJBCFestIhavurXZ5wWWVYVQflIgW58N1xSKCJCAFr9IMhAdbhtncKrxsaWdOYcskRTm9I0eBxHcRacMxge01XYKV/grVoxr/qqUkeFmwi5GWUqCzvf5nNEI51krHi4NcGTzDEL5KvqRpimwyNgWO7qZS6StydTLQzHCwSXUwvbuuC9xoNngXCCDdXzQtiUwJr1Y3r5PP4R+DVVPryrmfrzH5tH1qy/L04I3bsqgl2Rp4U5ESZIhOUizCYDefw4ZfrrD119Y+4p84atTdNyjaaEU/E2qsQlY/8WHHftqZr7mwSeM/QgrbyQmxvImM1+Vyc0OYWDqMt6nz44IkiBd+wcjAN9jVP4l/v20Cp4Fxrg/BgR+g1SN/+fE/cZvDhenwhA2xUHgR2gZJTe0/74Ig8mN0PA5m5suoAbjcMenDHchCik7FwHBuUt3b39raG0v95jKudaF4F0QfjiwDX+WUN2fEJ19tdrglQOlUlbC7BFqStF/XvF2DBb2574OROQ6FeCHCbT4NaBfWniHsRSBdsW+qM/igAAAWsa8XYBqZsP/r2+hyMKticwtlhjuKfPI8Q8UArkJDawDnGuj2GWJKuM6AOr7dUy5+lr78LvwY7sdGibJAUtaFYJkL7w8ESF5lGi48CM6hjuL0aId4OV/i7sh8UxOjV1M2GY7h/SFJG/nxxQ/ACZsetU4OgVaczMZx7UKps3rOIVfW0HDnWhAo8YJVnSMD41/fFawwKjc8JmqhUnEtDWLNcZonzg4l7nBiE1qzcq//LZjoYhuulRWWPm5NeB4Y7z6E7FI49f0vxen7R5BgrCKi9Yvwr12OSLf8AAAAAAAAAAAAAAA==",
+        "alt": "Đồ thị Ford–Bellman với cung 6→4 trọng số −6",
+        "width": 484,
+        "height": 217
+      }
+    },
+    "b2": {
+      "v": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "e": [
+        [
+          "1",
+          "2",
+          7
+        ],
+        [
+          "1",
+          "4",
+          8
+        ],
+        [
+          "4",
+          "2",
+          2
+        ],
+        [
+          "2",
+          "3",
+          4
+        ],
+        [
+          "2",
+          "6",
+          1
+        ],
+        [
+          "2",
+          "5",
+          2
+        ],
+        [
+          "6",
+          "3",
+          2
+        ],
+        [
+          "6",
+          "4",
+          -2
+        ],
+        [
+          "4",
+          "5",
+          2
+        ],
+        [
+          "5",
+          "6",
+          3
+        ]
+      ],
+      "directed": true,
+      "source": "1",
+      "targets": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "caption": "PDF · trang 81",
+      "figure": {
+        "src": "data:image/webp;base64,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",
+        "alt": "Đồ thị Ford–Bellman với cung 6→4 trọng số −2",
+        "width": 484,
+        "height": 217
+      }
+    }
+  },
+  "cheat": [
+    [
+      1,
+      "Bắt tay",
+      "Σ deg(v) = 2m. Nếu có hướng, Σ deg⁻(v) = Σ deg⁺(v) = m.",
+      "bac"
+    ],
+    [
+      1,
+      "Các họ đồ thị",
+      "Kₙ: n đỉnh, n(n−1)/2 cạnh. Cₙ: n và n. Wₙ: n+1 và 2n. Bổ sung · Qₙ: 2ⁿ đỉnh, n × 2ⁿ / 2 cạnh.",
+      "ho-do-thi"
+    ],
+    [
+      2,
+      "Ma trận trọng số",
+      "0 trên đường chéo. Ghi trọng số nếu có cạnh hoặc cung, ∞ nếu thiếu.",
+      "trong-so"
+    ],
+    [
+      2,
+      "Dijkstra",
+      "Chốt nhãn nhỏ nhất chưa chốt rồi thử giảm các nhãn kề. Trọng số phải không âm.",
+      "dijkstra"
+    ],
+    [
+      2,
+      "Ford–Bellman",
+      "Lₖ(v) = min(Lₖ₋₁(v), min[Lₖ₋₁(u)+w(u,v)]). Kiểm tra lượt n để phát hiện chu trình âm tới được.",
+      "ford-bellman"
+    ],
+    [
+      3,
+      "Euler và Fleury",
+      "Đồ thị liên thông vô hướng: 0 đỉnh lẻ cho chu trình, 2 đỉnh lẻ cho đường đi mở. Tránh cầu nếu còn cạnh khác.",
+      "fleury"
+    ],
+    [
+      3,
+      "Hamilton",
+      "Ore: deg(u)+deg(v) ≥ n cho cặp không kề. Dirac: min deg ≥ n/2. Cả hai xét n ≥ 3 và đều là điều kiện đủ.",
+      "hamilton"
+    ]
+  ]
+}
+</script>
+<style>
+:root{color-scheme:light;--ink:#192b27;--muted:#526761;--line:#dce6e0;--accent:#12634d;--paper:#fff;--back:#f5f8f5;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--back);color:var(--ink);line-height:1.6}
+a{color:var(--accent);text-underline-offset:.2em}button,input,textarea{font:inherit}button,a.nav,select{min-height:44px}button,.nav,select{border:1px solid var(--line);border-radius:9px;padding:.55rem .9rem;background:white;color:var(--ink)}button,.nav{cursor:pointer}button.primary,.nav.active{background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid #9a5c09;outline-offset:3px}
+.shell{width:min(100% - 2rem,1080px);margin:auto}.top{background:white;border-bottom:1px solid var(--line)}.top .shell,.row{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem}.top .shell{justify-content:space-between;padding-block:.65rem}.brand{font-weight:800;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.nav{display:inline-flex;align-items:center;text-decoration:none}nav{display:flex;gap:.4rem;flex-wrap:wrap}
+.hero{background:#123d32;color:#fff;padding:clamp(2rem,7vw,4rem) 0}.hero p{max-width:56ch;color:#d9eee4;margin-bottom:0}.hero h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(2rem,6vw,3.7rem);line-height:1.08;margin:.4rem 0}.eyebrow{font-size:.8rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}.layout{display:grid;gap:1rem;padding-block:1.5rem 3rem}.panel{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:clamp(1rem,3vw,1.65rem);margin-bottom:1rem;min-width:0;overflow-wrap:anywhere}.toc a{display:flex;align-items:center;min-height:44px}.toc h2{font-size:1rem}.panel h2,.panel h3{line-height:1.25;margin-top:0}.panel p:last-child{margin-bottom:0}.muted,small{color:var(--muted)}.block{border-inline-start:4px solid var(--bar);background:var(--shade);border-radius:7px;margin:.65rem 0;padding:.7rem .85rem}.block p{margin:.2rem 0}.def{--bar:#398265;--shade:#eaf5ee}.theorem{--bar:#5e5a9b;--shade:#f1eff9}.example{--bar:#337492;--shade:#eaf4f8}.note{--bar:#a46b21;--shade:#fff5df}.exercise{--bar:#367767;--shade:#e9f5f0}.bad{--bar:#b44737;--shade:#fff0ea}.prompt{white-space:pre-line}textarea{display:block;width:100%;min-height:70px;padding:.7rem;border:1px solid #8fa49a;border-radius:8px;margin:.3rem 0 .75rem;color:var(--ink);background:white}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:700}fieldset label{display:flex;align-items:center;gap:.6rem;min-height:44px}.status{font-weight:700}.solution{padding-left:1.4rem}.clock{font-variant-numeric:tabular-nums;font-weight:750}.foot{padding:1rem 0;border-top:1px solid var(--line)}
+@media(min-width:800px){.layout{grid-template-columns:230px minmax(0,1fr);gap:1.5rem}.toc{align-self:start;position:sticky;top:1rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+[data-chapter="2"]{--accent:#235695}[data-chapter="3"]{--accent:#7d3e79}
+.chapter-title{color:var(--accent);margin-top:.5rem}
+.chapter-links{margin:.7rem 0 1.1rem}
+select{max-width:100%}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{text-align:left;padding:.45rem .3rem;border-bottom:1px solid var(--line);vertical-align:top}
+th:first-child{width:54%}
+.chart{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:1rem 0}
+.chart-row{text-align:center;display:grid;grid-template-rows:7rem auto auto;gap:.25rem}
+.chart-track{display:flex;align-items:end;justify-content:center;background:#edf1ee;border-radius:8px}
+.chart-bar{width:min(65%,4rem);border-radius:8px 8px 0 0;background:var(--accent)}
+.flash{min-height:130px;display:grid;align-content:center}
+.graph-figure{margin:.8rem 0}
+.graph-figure img{display:block;max-width:100%;height:auto;border-radius:8px}
+.exam-note{margin-top:.5rem}
+</style>
+</head>
+<body>
+<header class="top"><div class="shell"><a class="brand" href="#">Lý thuyết đồ thị</a><nav aria-label="Điều hướng"><a class="nav" href="#ly-thuyet">Lý thuyết</a><a class="nav" href="#luyen-tap">Luyện tập</a><a class="nav" href="#flashcard">Flashcard</a><a class="nav" href="#thong-ke">Thống kê</a><a class="nav" href="#tra-cuu">Tra cứu</a></nav></div></header>
+<section class="hero"><div class="shell"><div class="eyebrow">Giáo trình tương tác</div><h1>Lý thuyết đồ thị</h1><p>Từ đỉnh và cạnh đến đường đi ngắn nhất, chu trình Euler và Hamilton. Học lý thuyết, giải bài tập và tự kiểm tra theo từng chương.</p></div></section>
+<div class="shell layout">
+  <aside class="panel toc" aria-label="Mục lục"><h2>Mục lục</h2><div id="toc"></div><hr><p id="progress" class="status" aria-live="polite"></p></aside>
+  <main><section id="ly-thuyet" aria-label="Lý thuyết"><div id="lessons"></div></section>
+  <section class="panel" id="luyen-tap"><h2>Luyện tập</h2><p class="muted">Mỗi dạng đạt từ 70% được đánh dấu hoàn thành. Bạn có thể chọn bất kỳ dạng nào.</p><div class="row chapter-links"><label for="practice-chapter">Chương</label><select id="practice-chapter"></select><label for="topic">Dạng bài</label><select id="topic"></select></div><div id="practice"></div></section>
+  <section class="panel" id="kiem-tra"><h2>Bài kiểm tra chương</h2><p>10 câu · 15 phút. Gợi ý trong bài kiểm tra trừ 10% điểm của câu. Chế độ Thi thử chấm sau khi nộp và ẩn gợi ý.</p><div class="row"><label for="exam-chapter">Chương</label><select id="exam-chapter"></select><button id="start" class="primary">Bắt đầu kiểm tra</button><button id="mock">Thi thử</button></div><p id="clock" class="clock"></p><form id="exam"></form><div id="exam-result" aria-live="polite"></div></section>
+  <section class="panel" id="flashcard"><h2>Flashcard</h2><div class="row"><label for="flash-chapter">Chương</label><select id="flash-chapter"></select></div><p id="flash-count" class="muted"></p><div id="flash-face" class="block def flash" aria-live="polite"></div><div class="row chapter-links"><button id="flash-prev">Thẻ trước</button><button id="flash-flip" class="primary">Lật thẻ</button><button id="flash-next">Thẻ sau</button></div><div id="flash-link"></div></section>
+  <section class="panel" id="thong-ke"><h2>Thống kê</h2><div id="statistics"></div><button id="review-start" class="primary">Ôn lại câu đã sai</button><div id="review" class="exam-note"></div></section>
+  <section class="panel" id="tra-cuu"><h2>Bảng tra cứu nhanh</h2><div id="cheat"></div></section>
+  </main>
+</div>
+<footer class="foot"><div class="shell muted">Nguồn bài học · <cite>Đồ thị</cite>, Nguyễn Viết Hưng, trang 2–96.</div></footer>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("course-data").textContent);
+const $ = id => document.getElementById(id);
+const normalize = value => value.normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
+const list = value => normalize(value).split(/[\s,;→>–—-]+/).filter(Boolean);
+const numbers = value => value.trim().split(/[\s,]+/).filter(Boolean).map(token =>
+  /^[+-]?\d+$/.test(token) ? Number(token) : NaN);
+const rows = (value,parse=list) => value.trim().split(/[;\n]+/).map(parse);
+const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
+let random=Math.random;
+const pick = values => values[Math.floor(random()*values.length)];
+const shuffle = values => {
+  const copy = [...values];
+  for (let i = copy.length-1; i>0; i--) {
+    const j = Math.floor(random()*(i+1));
+    [copy[i],copy[j]] = [copy[j],copy[i]];
+  }
+  return copy;
+};
+const graph = (names, edges, directed=false) => ({v:[...names], e:edges.map(edge=>[...edge]), directed});
+function adjacency(g) {
+  const matrix=g.v.map(()=>g.v.map(()=>0));
+  for (const [u,v] of g.e) {
+    const i=g.v.indexOf(u), j=g.v.indexOf(v);
+    matrix[i][j]++;
+    if (!g.directed && i!==j) matrix[j][i]++;
+  }
+  return matrix;
+}
+function degrees(g, vertex) {
+  const incoming=g.e.filter(([,v])=>v===vertex).length;
+  const outgoing=g.e.filter(([u])=>u===vertex).length;
+  return g.directed ? [incoming,outgoing] : incoming+outgoing;
+}
+function adjacent(g,u,v) {
+  return g.e.some(([a,b])=>(a===u && b===v)||(!g.directed && a===v && b===u));
+}
+function components(g) {
+  const unseen = new Set(g.v);
+  const groups = [];
+  for (const start of g.v) {
+    if (!unseen.delete(start)) continue;
+    const group = [start];
+    for (const u of group) for (const v of g.v) {
+      if (unseen.has(v) && adjacent(g,u,v)) {
+        unseen.delete(v);
+        group.push(v);
+      }
+    }
+    groups.push(group);
+  }
+  return groups;
+}
+// Backtrack over bijections, rejecting inconsistent adjacency as soon as possible.
+function isomorphism(g,h) {
+  const a=adjacency(g), b=adjacency(h), n=g.v.length;
+  function search(mapping) {
+    const i=mapping.length;
+    if (i===n) return mapping;
+    for (let j=0;j<n;j++) {
+      if (mapping.includes(j) || a[i][i]!==b[j][j] || degrees(g,g.v[i])!==degrees(h,h.v[j])) continue;
+      if (mapping.some((k,l)=>a[i][l]!==b[j][k])) continue;
+      const result=search([...mapping,j]);
+      if (result) return result;
+    }
+    return null;
+  }
+  return n===h.v.length && g.e.length===h.e.length ? search([]) : null;
+}
+function validWalk(g, path, start, end, cycle) {
+  if (path.length < (cycle ? 4 : 2) ||
+      (cycle ? path[0]!==path.at(-1) : path[0]!==start||path.at(-1)!==end)) return false;
+  const distinct=cycle ? path.slice(0,-1) : path;
+  return new Set(distinct).size===distinct.length &&
+    path.slice(1).every((v,i)=>adjacent(g,path[i],v));
+}
+function findWalk(g,start,end,cycle) {
+  function extend(path) {
+    const u=path.at(-1);
+    if (!cycle && u===end) return path;
+    if (cycle && path.length>=3 && adjacent(g,u,start)) return [...path,start];
+    for (const v of g.v) if (!path.includes(v) && adjacent(g,u,v)) {
+      const result=extend([...path,v]);
+      if (result) return result;
+    }
+    return null;
+  }
+  return extend([start]);
+}
+function familyGraph(kind,n) {
+  const size=kind==="Q" ? 2**n : n+Number(kind==="W");
+  const vertices=Array.from({length:size},(_,i)=>i);
+  const edges=[];
+  for (const u of vertices) for (const v of vertices.slice(u+1)) {
+    const bits=u^v;
+    if (kind==="K" || (kind==="Q" && (bits & (bits-1))===0) ||
+        (["C","W"].includes(kind) && (v===u+1 || (u===0&&v===n-1) || (kind==="W"&&v===n)))) {
+      edges.push([u,v]);
+    }
+  }
+  return {v:vertices,e:edges};
+}
+function describe(g) {
+  return "Đỉnh (theo thứ tự) "+g.v.join(", ").toUpperCase()+".\n"+(g.directed?"Cung ":"Cạnh ")+
+    (g.e.map(edge=>edge.slice(0,2).join(g.directed?" → ":" — ").toUpperCase()+(edge.length===3?" ("+edge[2]+")":"")).join(", ")||"∅")+".";
+}
+const displayWalk = values => values.join(" → ").toUpperCase();
+const canonicalGroups = groups => groups.map(group=>[...group].sort().join(" ")).sort();
+function numbered(answer, steps) {
+  return {answer,steps,check:value=>same(numbers(value),numbers(String(answer)))};
+}
+// Each generator creates a problem, a worked solution and a validator from the same graph.
+const generators = {
+  type() {
+    const g=graph("abcd",["ab","bc",...pick([["cd"],["ab"],["bb"]])]);
+    const matrix=adjacency(g);
+    const loop=matrix.some((row,i)=>row[i]>0);
+    const parallel=matrix.some(row=>row.some(count=>count>1));
+    const answer=loop?"Giả đồ thị":parallel?"Đa đồ thị":"Đơn đồ thị";
+    return {prompt:describe(g),answer,steps:[loop?"Tìm thấy khuyên.":"Kiểm tra đường chéo: không có khuyên.",parallel?"Có một cặp cạnh song song.":"Không có cạnh song song.", "Theo phân loại, chọn "+answer.toLowerCase()+"."],check:value=>normalize(value)===normalize(answer)};
+  },
+  matrix() {
+    const g=graph("abcd",shuffle(["ab","ac","ba","cd","dd","ab","da"]).slice(0,pick([3,4,5])),pick([true,false]));
+    const expected=adjacency(g);
+    return {prompt:describe(g),answer:expected.map(r=>r.join(" ")).join("; "),
+      steps:expected.map((row,i)=>"Đếm từ "+g.v[i].toUpperCase()+" đến từng đỉnh: "+row.join(", ")+"."),
+      check:value=>same(rows(value,numbers),expected)};
+  },
+  degree() {
+    const g=graph("abcd",shuffle(["ab","ac","ad","ab","aa","bc","bd"]).slice(0,pick([3,4,5])));
+    const answer=degrees(g,"a");
+    const loops=g.e.filter(([u,v])=>u==="a"&&v==="a").length;
+    return {prompt:describe(g)+"\nTính bậc của A.",...numbered(answer,[
+      "Đếm các cạnh thường kề A: "+(answer-2*loops)+".",
+      "Số khuyên tại A là "+loops+", mỗi khuyên góp 2.",
+      "Cộng lại: "+(answer-2*loops)+" + 2 × "+loops+" = "+answer+"."] )};
+  },
+  directed() {
+    const g=graph("abcd",shuffle(["ab","ac","ba","da","aa","ca","bd"]).slice(0,pick([3,4,5])),true);
+    const [incoming,outgoing]=degrees(g,"a");
+    return {prompt:describe(g)+"\nTính bậc vào và bậc ra của A.",...numbered(incoming+" "+outgoing,[
+      "Lọc các cung kết thúc ở A: "+incoming+".","Lọc các cung bắt đầu ở A: "+outgoing+".",
+      "Nếu có khuyên ở A, giữ cung đó trong cả hai phép đếm."])};
+  },
+  handshake() {
+    const g=graph("abcde",shuffle(["ab","ac","ad","ae","bb","bc","cd","de","ce"]).slice(0,pick([2,3,4,5,6,7])));
+    const d=g.v.map(v=>degrees(g,v));
+    const sum=d.reduce((a,b)=>a+b,0);
+    return {prompt:"Một đồ thị vô hướng có dãy bậc "+d.join(", ")+". Đồ thị có bao nhiêu cạnh?",
+      ...numbered(sum/2,["Cộng các bậc: "+d.join(" + ")+" = "+sum+".","Chia tổng cho 2: "+sum+" ÷ 2 = "+sum/2+"."])};
+  },
+  iso() {
+    const g=graph("abcd",pick([["ab","bc","cd"],["ab","bc","cd","da"],["ab","ac","ad"]]));
+    const names=shuffle([..."pqrs"]);
+    const edges=g.e.map(edge=>edge.map(v=>names[g.v.indexOf(v)]).join(""));
+    const h=graph("pqrs",pick([edges,["pq","pr","ps"],["pq","qr","rs","sp"]]));
+    const mapping=isomorphism(g,h), answer=mapping?"Có":"Không";
+    const sequence=x=>x.v.map(v=>degrees(x,v)).sort((a,b)=>a-b).join(", ");
+    return {prompt:"G. "+describe(g)+"\nH. "+describe(h)+"\nG và H có đẳng cấu không?",answer,
+      steps:["Sắp dãy bậc: G ("+sequence(g)+"), H ("+sequence(h)+").",
+        mapping?"Một song ánh bảo toàn kề: "+mapping.map((j,i)=>(g.v[i]+" → "+h.v[j]).toUpperCase()).join(", ")+".":"Không có song ánh bảo toàn các cặp kề."],
+      check:value=>normalize(value)===normalize(answer)};
+  },
+  path() {return walkProblem(false);},
+  cycle() {return walkProblem(true);},
+  components() {
+    const names=shuffle([..."abcde"]);
+    const g=graph("abcde",[names[0]+names[1],names[2]+names[3],...pick([[],[names[3]+names[4]],[names[1]+names[2]]])]);
+    const groups=components(g);
+    return {prompt:describe(g)+"\nLiệt kê các thành phần liên thông.",answer:groups.map(row=>row.join(" ")).join("; ").toUpperCase(),
+      steps:groups.map((group,i)=>"Lần "+(i+1)+": duyệt từ "+group[0].toUpperCase()+", thu được {"+group.join(", ").toUpperCase()+"}."),
+      check:value=>same(canonicalGroups(rows(value)),canonicalGroups(groups))};
+  },
+  family(previous) {
+    const kind=previous ? pick(["K","C","W","Q"].filter(k=>k!==previous.kind)) : pick(["K","C","W","Q"]);
+    const n=pick(kind==="Q"?[0,1,2,3,4,5]:[3,4,5,6,7,8]);
+    const g=familyGraph(kind,n);
+    const rules={K:"Có n đỉnh, mỗi cặp đỉnh cho một cạnh.",C:"Có n đỉnh trên vòng và mỗi đỉnh có bậc 2.",W:"Có n đỉnh và n cạnh trên vòng. Thêm một đỉnh tâm và n cạnh nối tâm.",Q:"Có 2ⁿ chuỗi bit. Mỗi đỉnh kề n đỉnh, nên chia tổng bậc cho 2."};
+    return {kind,prompt:"Đếm số đỉnh và cạnh của "+kind+"("+n+").",...numbered(g.v.length+" "+g.e.length,[
+      rules[kind],"Thay n = "+n+": có "+g.v.length+" đỉnh và "+g.e.length+" cạnh."])};
+  }
+};
+function walkProblem(cycle) {
+  const names=shuffle([..."abcde"]);
+  const edges=names.map((v,i)=>v+names[(i+1)%names.length]);
+  edges.push(names[0]+names[2],names[1]+names[3]);
+  const g=graph("abcde",edges);
+  const start=names[0], end=names[3];
+  const path=findWalk(g,start,end,cycle);
+  return {prompt:describe(g)+"\n"+(cycle?"Tìm một chu trình sơ cấp.":"Tìm một đường đi sơ cấp từ "+start.toUpperCase()+" đến "+end.toUpperCase()+"."),answer:displayWalk(path),
+    steps:[...path.slice(1).map((v,i)=>"Đi theo cạnh "+displayWalk([path[i],v])+"."),
+      cycle?"Đỉnh cuối trùng đỉnh đầu. Các đỉnh còn lại chỉ xuất hiện một lần.":"Đã tới đúng đích và không lặp đỉnh."],
+    check:value=>validWalk(g,list(value),start,end,cycle)};
+}
+// Weighted arcs are expanded in both directions only for undirected graphs.
+function arcs(g) {
+  return g.directed ? g.e : g.e.flatMap(([u,v,w])=>[[u,v,w],[v,u,w]]);
+}
+const showNumber = value => value===Infinity ? "∞" : String(value);
+const showLabels = values => values.map(showNumber).join(" ");
+const parseLabels = value => value.trim().toLowerCase().split(/[\s,]+/).filter(Boolean).map(token => {
+  if (["∞","inf","infinity","oo"].includes(token)) return Infinity;
+  return /^[+-]?\d+$/.test(token) ? Number(token) : NaN;
+});
+const equalLabels = (a,b) => a.length===b.length && a.every((value,i)=>value===b[i]);
+const equalRows = (a,b) => a.length===b.length && a.every((value,i)=>equalLabels(value,b[i]));
+function labels(g) {
+  return g.v.map(v=>v===g.source?0:Infinity);
+}
+function weightedMatrix(g) {
+  const matrix=g.v.map((u,i)=>g.v.map((v,j)=>i===j?0:Infinity));
+  for(const [u,v,w] of arcs(g)) matrix[g.v.indexOf(u)][g.v.indexOf(v)]=w;
+  return matrix;
+}
+function dijkstra(g) {
+  const d=labels(g), parent=new Map(), trace=[], closed=new Set();
+  const edges=arcs(g);
+  while (closed.size<g.v.length) {
+    // Vertex order breaks ties, making all trace rows reproducible.
+    const i=d.reduce((best,cost,j)=>!closed.has(g.v[j]) && cost<(d[best]??Infinity)?j:best,-1);
+    if(i<0) break;
+    const u=g.v[i];
+    closed.add(u);
+    for(const [from,to,w] of edges) {
+      if(from!==u || closed.has(to)) continue;
+      const j=g.v.indexOf(to);
+      if(d[i]+w<d[j]) {
+        d[j]=d[i]+w;
+        parent.set(to,u);
+      }
+    }
+    trace.push({u,d:[...d]});
+  }
+  return {d,parent,trace};
+}
+function bellmanFord(g) {
+  const trace=[labels(g)], edges=arcs(g);
+  let changed=false;
+  for(let k=1;k<=g.v.length;k++) {
+    const old=trace.at(-1), next=[...old];
+    for(const [u,v,w] of edges) {
+      const j=g.v.indexOf(v);
+      next[j]=Math.min(next[j],old[g.v.indexOf(u)]+w);
+    }
+    changed=!equalLabels(old,next);
+    trace.push(next);
+    if(!changed) break;
+  }
+  return {d:trace.at(-1),trace,negative:changed && trace.length===g.v.length+1};
+}
+const vertexNames = vertices => vertices.join(", ").toUpperCase();
+function weightedPrompt(g) {
+  return (g.caption?g.caption+"\n":"")+describe(g);
+}
+function distanceProblem(prompt,answer,steps) {
+  return {prompt,answer:showLabels(answer),steps,check:value=>equalLabels(parseLabels(value),answer)};
+}
+function traceProblem(prompt,answer,steps) {
+  return {prompt,answer:answer.map(showLabels).join("; "),steps,check:value=>equalRows(rows(value,parseLabels),answer)};
+}
+function yesNo(prompt,result,steps) {
+  const answer=result?"Có":"Không";
+  return {prompt,answer,steps,check:value=>normalize(value)===normalize(answer)};
+}
+function adaptedFixture(key,variant) {
+  const original=DATA.fixtures[key];
+  if(!variant) return original;
+  const factor=pick([2,3,4,5,6]);
+  const offset=pick([0,1,2,3]);
+  const g={...original,caption:"Biến thể · Bổ sung",e:original.e.map(([u,v,w])=>[u,v,w*factor+(w<0?0:offset)])};
+  if(key==="d3") g.e=[["a","b",factor+offset],["a","c",factor+offset+2],["c","b",-3]];
+  return g;
+}
+function dijkstraProblem(topic,variant) {
+  const g=adaptedFixture(topic.fixture,variant);
+  const {d,parent,trace}=dijkstra(g);
+  const steps=trace.map(({u,d:row})=>"Chốt "+u.toUpperCase()+" rồi cập nhật: "+showLabels(row)+".");
+  const prefix=weightedPrompt(g)+"\nNguồn: "+g.source.toUpperCase()+". ";
+  if(topic.id==="dijkstraSteps") {
+    return traceProblem(prefix+"Nhập các hàng nhãn sau mỗi lần chốt và cập nhật, kể cả lượt chốt nguồn. Khi hòa, chọn đỉnh đứng trước trong thứ tự đã cho.",trace.map(row=>row.d),steps);
+  }
+  if(topic.id==="dijkstra4") {
+    const end=g.targets[0], shortest=d[g.v.indexOf(end)], path=[end];
+    while(path[0]!==g.source) path.unshift(parent.get(path[0]));
+    return {prompt:prefix+"Tìm đường đi ngắn nhất tới "+end.toUpperCase()+" và chiều dài.",
+      answer:displayWalk(path)+"; "+shortest,steps:[...steps,"Lần ngược các đỉnh trước: "+displayWalk(path)+"."],
+      check:value=>{
+        const parts=value.trim().split(/[;\n]+/);
+        if(parts.length!==2 || !equalLabels(parseLabels(parts[1]),[shortest])) return false;
+        const route=list(parts[0]), matrix=weightedMatrix(g);
+        const cost=route.slice(1).reduce((sum,v,i)=>sum+matrix[g.v.indexOf(route[i])]?.[g.v.indexOf(v)],0);
+        return route[0]===g.source && route.at(-1)===end && new Set(route).size===route.length && cost===shortest;
+      }};
+  }
+  const answer=g.targets.map(v=>d[g.v.indexOf(v)]);
+  return distanceProblem(prefix+"Tìm khoảng cách tới "+vertexNames(g.targets)+".",answer,steps);
+}
+function bellmanProblem(topic,variant) {
+  const g=adaptedFixture(topic.fixture,variant);
+  if(variant && topic.id==="bellman1" && pick([true,false])) {
+    g.e=g.e.map(([u,v,w])=>[u,v,w<0?-1:w]);
+  }
+  const {d,trace,negative}=bellmanFord(g);
+  const steps=trace.map((row,i)=>"Lượt "+i+": "+showLabels(row)+".");
+  const prefix=weightedPrompt(g)+"\nNguồn: "+g.source+". ";
+  if(topic.id==="bellman1") return yesNo(prefix+"Có chu trình âm đi tới được từ nguồn không?",negative,[
+    ...steps,negative?"Nhãn còn giảm ở lượt |V|.":"Nhãn đã ổn định, không phát hiện chu trình âm tới được."
+  ]);
+  if(topic.id==="bellmanSteps") {
+    return traceProblem(prefix+"Nhập các hàng từ lượt 1 đến hết lượt 3, theo thứ tự đỉnh đã cho.",trace.slice(1,4),steps.slice(0,4));
+  }
+  return distanceProblem(prefix+"Tìm khoảng cách tới "+vertexNames(g.targets)+".",g.targets.map(v=>d[g.v.indexOf(v)]),steps);
+}
+Object.assign(generators,{
+  weights() {
+    const g={...graph("abcd",[],pick([true,false])),e:shuffle(["ab","ac","bd","cd","da"]).slice(0,4).map(([u,v])=>[u,v,pick([1,2,3,4,5,6,7])])};
+    const matrix=weightedMatrix(g);
+    return traceProblem(describe(g)+"\nViết ma trận trọng số theo thứ tự đã cho.",matrix,
+      matrix.map((row,i)=>"Hàng "+g.v[i].toUpperCase()+": "+showLabels(row)+"."));
+  },
+  dijkstra1: (variant,topic)=>dijkstraProblem(topic,variant),
+  dijkstra2: (variant,topic)=>dijkstraProblem(topic,variant),
+  dijkstra4: (variant,topic)=>dijkstraProblem(topic,variant),
+  dijkstraSteps: (variant,topic)=>dijkstraProblem(topic,variant),
+  negative(variant) {
+    const g=adaptedFixture("d3",variant);
+    const frozen=dijkstra(g).d[1], actual=bellmanFord(g).d[1];
+    return distanceProblem(weightedPrompt(g)+"\nNhập hai số theo thứ tự: nhãn B khi Dijkstra chốt B, rồi khoảng cách ngắn nhất thật sự từ A tới B.",[frozen,actual],[
+      "Cung trực tiếp A→B làm B được chốt trước C với nhãn "+frozen+".",
+      "Sau khi xét C, đường A→C→B dài "+actual+" nhưng B đã chốt.",
+      "Vì "+actual+" < "+frozen+", Dijkstra theo quy tắc chốt nhãn đã trả sai."
+    ]);
+  },
+  dijkstraAllowed() {
+    const g={...graph("abcd",[],true),e:[["a","b",pick([-3,-2,0,1,4,6])],["a","c",pick([3,5,7])],["c","b",2],["b","d",5]]};
+    const minimum=Math.min(...g.e.map(edge=>edge[2]));
+    return yesNo(describe(g)+"\nĐồ thị thỏa điều kiện trọng số để dùng Dijkstra không?",minimum>=0,[
+      "Tìm trọng số nhỏ nhất: "+minimum+".",minimum<0?"Có cung âm, điều kiện không thỏa.":"Mọi trọng số không âm, điều kiện thỏa."
+    ]);
+  },
+  bellman1: (variant,topic)=>bellmanProblem(topic,variant),
+  bellman2: (variant,topic)=>bellmanProblem(topic,variant),
+  bellmanSteps: (variant,topic)=>bellmanProblem(topic,variant)
+});
+
+// Each parallel edge has its own index. Fleury tests bridges on the remaining edges.
+function edgeDestination(g,index,from) {
+  const [u,v]=g.e[index];
+  if(u===from) return v;
+  if(!g.directed && v===from) return u;
+  return null;
+}
+function isBridge(g,remaining,index,from) {
+  const target=edgeDestination(g,index,from), seen=new Set([from]), queue=[from];
+  for(const u of queue) for(const candidate of remaining) {
+    if(candidate===index) continue;
+    const v=edgeDestination(g,candidate,u);
+    if(v!==null && !seen.has(v)) {
+      seen.add(v);
+      queue.push(v);
+    }
+  }
+  return !seen.has(target);
+}
+function fleury(g,start) {
+  const remaining=new Set(g.e.keys()), path=[start], steps=[];
+  while(remaining.size) {
+    const from=path.at(-1);
+    const candidates=[...remaining].filter(i=>edgeDestination(g,i,from)!==null);
+    if(!candidates.length) break;
+    const edge=candidates.find(i=>!isBridge(g,remaining,i,from))??candidates[0];
+    const to=edgeDestination(g,edge,from);
+    steps.push("Đi "+displayWalk([from,to])+(candidates.length===1?" (cạnh duy nhất còn kề).":" (không phải cầu ở bước này)."));
+    remaining.delete(edge);
+    path.push(to);
+  }
+  return {path,steps};
+}
+function validEuler(g,path,cycle) {
+  if(path.length!==g.e.length+1 || !g.v.includes(path[0]) || (path[0]===path.at(-1))!==cycle) return false;
+  const remaining=new Set(g.e.keys());
+  for(let i=1;i<path.length;i++) {
+    const match=[...remaining].find(j=>edgeDestination(g,j,path[i-1])===path[i]);
+    if(match===undefined) return false;
+    remaining.delete(match);
+  }
+  return remaining.size===0;
+}
+function ring(vertices) {
+  return vertices.map((u,i)=>u+vertices[(i+1)%vertices.length]);
+}
+function eulerGraph(open=false) {
+  const v=shuffle([..."abcdef"]);
+  const e=[...ring(v.slice(0,3)),...ring([v[2],v[3],v[4],v[5]])];
+  if(open) e.push(v[0]+v[5]);
+  else if(pick([true,false])) e.push(v[0]+v[1],v[0]+v[1]);
+  return graph(v.join(""),e);
+}
+function eulerWalk(g,cycle) {
+  const odd=g.v.filter(v=>degrees(g,v)%2);
+  const {path,steps}=fleury(g,cycle?g.v[0]:odd[0]);
+  return {prompt:(g.caption?g.caption+"\n":"")+describe(g)+"\nDùng Fleury để tìm "+(cycle?"một chu trình Euler.":"một đường đi Euler mở."),answer:displayWalk(path),
+    steps:["Các đỉnh bậc lẻ: "+(vertexNames(odd)||"không có")+".",...steps],
+    check:value=>validEuler(g,list(value),cycle)};
+}
+function hamiltonGraph() {
+  const v=shuffle([..."abcdef"]);
+  const edges=ring(v);
+  const variant=pick([0,1,2]);
+  if(variant===2) return graph(v.join(""),edges.slice(0,-1));
+  for(let i=0;i<v.length;i++) for(let j=i+2;j<v.length;j++) {
+    if(i===0 && j===v.length-1) continue;
+    if(variant===1 || pick([true,false,false])) edges.push(v[i]+v[j]);
+  }
+  return graph(v.join(""),edges);
+}
+// A Hamilton cycle must visit all vertices before closing the cycle.
+function hamilton(g) {
+  function extend(path) {
+    const u=path.at(-1), start=path[0];
+    if(path.length===g.v.length) return adjacent(g,u,start)?[...path,start]:null;
+    for(const v of g.v) if(!path.includes(v) && adjacent(g,u,v)) {
+      const cycle=extend([...path,v]);
+      if(cycle) return cycle;
+    }
+    return null;
+  }
+  return extend([g.v[0]]);
+}
+function hamiltonSteps(g,cycle) {
+  const forced=g.v.filter(v=>degrees(g,v)===2);
+  return ["Liệt kê đỉnh bậc 2: "+(vertexNames(forced)||"không có")+". "+(forced.length?"Giữ hai cạnh kề mỗi đỉnh này.":""),
+    "Khi chọn cạnh, tránh khép một vòng trước khi đi qua đủ "+g.v.length+" đỉnh.",
+    cycle?"Một chu trình đi qua đủ đỉnh là "+displayWalk(cycle)+".":"Không có cách chọn đủ cạnh để khép chu trình."];
+}
+Object.assign(generators,{
+  eulerKind() {
+    const g=eulerGraph(pick([true,false]));
+    if(pick([true,false])) g.e.splice(pick([0,2,4]),1);
+    const odd=g.v.filter(v=>degrees(g,v)%2), count=components(g).length;
+    const choice=count!==1?"Không có":odd.length===0?"Chu trình Euler":odd.length===2?"Đường đi Euler mở":"Không có";
+    return {prompt:describe(g)+"\nChọn kết luận về Euler.",answer:choice,
+      steps:["Số thành phần liên thông: "+count+".","Số đỉnh bậc lẻ: "+odd.length+".","Kết luận: "+choice.toLowerCase()+"."],
+      check:value=>normalize(value)===normalize(choice)};
+  },
+  eulerDirected() {
+    const v=shuffle([..."abcd"]);
+    const g=graph(v.join(""),[...ring(v),...pick([[],[v[0]+v[2]],[v[1]+v[2],v[2]+v[1]]])],true);
+    const degreesByVertex=g.v.map(v=>degrees(g,v));
+    return yesNo(describe(g)+"\nĐồ thị có chu trình Euler không?",degreesByVertex.every(([a,b])=>a===b),
+      degreesByVertex.map(([a,b],i)=>g.v[i].toUpperCase()+": bậc vào "+a+", bậc ra "+b+"."));
+  },
+  eulerOdd() {
+    const g=eulerGraph(true), odd=g.v.filter(v=>degrees(g,v)%2).sort();
+    return {prompt:describe(g)+"\nTìm hai đầu của một đường đi Euler mở.",answer:vertexNames(odd),
+      steps:g.v.map(v=>v.toUpperCase()+": bậc "+degrees(g,v)+(odd.includes(v)?", chọn làm đầu mút.":".")),
+      check:value=>same(list(value).sort(),odd)};
+  },
+  fleuryCycle(variant) {return eulerWalk(variant?eulerGraph():DATA.fixtures.euler90,true);},
+  fleuryOpen() {return eulerWalk(eulerGraph(true),false);},
+  ore() {
+    const g=hamiltonGraph(), n=g.v.length;
+    const pairs=g.v.flatMap((u,i)=>g.v.slice(i+1).filter(v=>!adjacent(g,u,v)).map(v=>[u,v,degrees(g,u)+degrees(g,v)]));
+    return yesNo(describe(g)+"\nĐồ thị thỏa điều kiện Ore không?",pairs.every(([, ,sum])=>sum>=n),
+      [...(pairs.length?pairs.map(([u,v,sum])=>vertexNames([u,v])+": tổng bậc "+sum+"."):["Không có cặp đỉnh không kề."]),"So sánh mọi tổng với n = "+n+"."]);
+  },
+  dirac() {
+    const g=hamiltonGraph(), minimum=Math.min(...g.v.map(v=>degrees(g,v)));
+    return yesNo(describe(g)+"\nĐồ thị thỏa điều kiện Dirac không?",minimum>=g.v.length/2,[
+      "Dãy bậc theo thứ tự đã cho: "+g.v.map(v=>degrees(g,v)).join(", ")+".",
+      "So sánh bậc nhỏ nhất "+minimum+" với n/2 = "+g.v.length/2+"."
+    ]);
+  },
+  hamCycle() {
+    const v=shuffle([..."abcdef"]);
+    const g=graph(v.join(""),[...ring(v),v[0]+v[3],v[1]+v[4]]);
+    const cycle=hamilton(g);
+    return {prompt:describe(g)+"\nTìm một chu trình Hamilton.",answer:displayWalk(cycle),steps:hamiltonSteps(g,cycle),
+      check:value=>{
+        const path=list(value);
+        return path.length===g.v.length+1 && validWalk(g,path,"","",true);
+      }};
+  },
+  hamForced() {
+    const v=shuffle([..."abcdef"]);
+    const g=graph(v.join(""),[...ring(v),v[1]+v[4]]);
+    const vertex=v[0], neighbors=g.v.filter(u=>adjacent(g,vertex,u)).sort();
+    return {prompt:describe(g)+"\nTìm hai đỉnh kề "+vertex.toUpperCase()+" qua hai cạnh buộc dùng trong chu trình Hamilton.",answer:vertexNames(neighbors),
+      steps:[vertex.toUpperCase()+" có đúng hai cạnh kề.","Mỗi đỉnh trong chu trình phải dùng đúng hai cạnh, nên giữ cả hai cạnh này."],
+      check:value=>same(list(value).sort(),neighbors)};
+  },
+  hamExists() {
+    const g=hamiltonGraph(), cycle=hamilton(g);
+    return yesNo(describe(g)+"\nCó chu trình Hamilton không?",Boolean(cycle),hamiltonSteps(g,cycle));
+  }
+});
+// Store seeds with missed questions so review can restore the original exercise.
+function makeProblem(topic,seed,variant) {
+  let state=seed;
+  const oldRandom=random;
+  random=()=>{
+    state=(Math.imul(1664525,state)+1013904223)>>>0;
+    return state/4294967296;
+  };
+  try {
+    const result=generators[topic.id](topic.chapter===1?undefined:variant,topic);
+    return {...result,topic,seed,variant};
+  } finally {
+    random=oldRandom;
+  }
+}
+function generate(topic,previous,randomize=false) {
+  let result;
+  do {
+    const seed=Math.floor(Math.random()*4294967296);
+    result=makeProblem(topic,seed,Boolean(previous)||randomize);
+  } while(result.prompt===previous?.prompt);
+  return result;
+}
+function make(tag, content="", className="") {
+  const element=document.createElement(tag);
+  element.textContent=content;
+  if (className) element.className=className;
+  return element;
+}
+function link(label, id) {
+  const element=make("a",label);
+  element.href="#"+id;
+  return element;
+}
+function block(label,value,className) {
+  const wrapper=make("div","","block "+className);
+  wrapper.append(make("strong",label),make("p",value));
+  return wrapper;
+}
+const styles={"Định nghĩa":"def","Định lý":"theorem","Ví dụ":"example","Chú ý":"note"};
+function option(value,label) {
+  const item=make("option",label);
+  item.value=value;
+  return item;
+}
+const topicsFor = chapter => DATA.quiz.filter(topic=>topic.chapter===chapter);
+for (const chapter of DATA.chapters) {
+  const panel=make("section");
+  panel.dataset.chapter=chapter.id;
+  panel.id="chuong-"+chapter.id;
+  const heading=make("h2","Chương "+chapter.id+" · "+chapter.title,"chapter-title");
+  panel.append(heading);
+  $("toc").append(link("Chương "+chapter.id,panel.id));
+  for (const lesson of DATA.lessons.filter(item=>item.chapter===chapter.id)) {
+    const section=make("section","","panel");
+    section.id=lesson.id;
+    section.append(make("h3",lesson.title),make("small","PDF · trang "+lesson.pages));
+    for (const [label,value] of lesson.blocks) section.append(block(label,value,styles[label]));
+    panel.append(section);
+  }
+  const actions=make("div","","row chapter-links");
+  const practiceLink=link("Luyện tập Chương "+chapter.id,"luyen-tap");
+  practiceLink.className="nav";
+  practiceLink.addEventListener("click",()=>selectPracticeChapter(chapter.id));
+  const examLink=link("Bài kiểm tra chương","kiem-tra");
+  examLink.className="nav";
+  examLink.addEventListener("click",()=>{
+    if(!$("exam-chapter").disabled) $("exam-chapter").value=chapter.id;
+    $("kiem-tra").dataset.chapter=$("exam-chapter").value;
+  });
+  actions.append(practiceLink,examLink);
+  panel.append(actions);
+  $("lessons").append(panel);
+  for(const id of ["practice-chapter","exam-chapter","flash-chapter"]) $(id).append(option(chapter.id,"Chương "+chapter.id));
+}
+const storageKey="lythuyetdothi-chapter1-v1";
+let progress={}, history={scores:{},exams:{},missed:[]};
+let canStore=true;
+try {
+  progress=JSON.parse(localStorage.getItem(storageKey))||{};
+  history=JSON.parse(localStorage.getItem("lythuyetdothi-history-v2"))||history;
+} catch {canStore=false;}
+function showProgress() {
+  const done=DATA.quiz.filter(topic=>progress[topic.id]>=.7).length;
+  $("progress").textContent=done+"/"+DATA.quiz.length+" dạng đã hoàn thành"+(canStore?".":" · phiên hiện tại.");
+}
+function saveProgress() {
+  try {
+    localStorage.setItem(storageKey,JSON.stringify(progress));
+    localStorage.setItem("lythuyetdothi-history-v2",JSON.stringify(history));
+  } catch {canStore=false;}
+  showProgress();
+  renderStats();
+}
+function remember(problem,score) {
+  const id=problem.topic.id;
+  progress[id]=Math.max(progress[id]||0,score);
+  history.scores[id]=score;
+  const found=history.missed.findIndex(item=>item.id===id && item.variant===problem.variant &&
+    (item.seed===problem.seed || (problem.topic.fixture && !problem.variant)));
+  if(score===0 && found===-1) history.missed.push({id,seed:problem.seed,variant:problem.variant});
+  if(score>0 && found!==-1) history.missed.splice(found,1);
+}
+function selectPracticeChapter(id) {
+  $("practice-chapter").value=id;
+  $("luyen-tap").dataset.chapter=id;
+  $("topic").replaceChildren(...topicsFor(id).map(topic=>option(topic.id,topic.title)));
+  renderPractice();
+}
+function question(problem, key, allowHint) {
+  const {topic}=problem;
+  const field=make("fieldset","","block exercise");
+  field.append(make("legend",topic.title));
+  if (topic.fixture && !problem.variant && DATA.fixtures[topic.fixture].figure) {
+    const figure=make("figure","","graph-figure");
+    const image=make("img");
+    Object.assign(image,DATA.fixtures[topic.fixture].figure);
+    figure.append(image);
+    field.append(figure);
+  }
+  if (!topic.fixture) field.append(make("small","Bổ sung · Bài tập tương tác"));
+  field.append(make("p",problem.prompt,"prompt"),make("p",topic.input,"muted"));
+  let read;
+  if (topic.options) {
+    for (const value of topic.options) {
+      const label=make("label",value), input=make("input");
+      input.type="radio";
+      input.name=key;
+      input.value=value;
+      label.prepend(input);
+      field.append(label);
+    }
+    read=()=>field.querySelector("input:checked")?.value||"";
+  } else {
+    const input=make("textarea");
+    input.setAttribute("aria-label","Đáp án: "+topic.title);
+    input.spellcheck=false;
+    field.append(input);
+    read=()=>input.value;
+  }
+  let hinted=false;
+  if (allowHint) {
+    const hint=make("button","Gợi ý");
+    hint.type="button";
+    const details=make("p","","muted");
+    details.setAttribute("aria-live","polite");
+    hint.addEventListener("click",()=>{
+      hinted=true;
+      hint.disabled=true;
+      details.textContent=topic.hint+" Dùng gợi ý trừ 10% điểm câu này.";
+    });
+    field.append(hint,details);
+  }
+  const grade=()=>{
+    field.disabled=true;
+    return problem.check(read()) ? (hinted ? 0.9 : 1) : 0;
+  };
+  return {field,grade};
+}
+function feedback(problem,score) {
+  if (score) return block("Đúng",score===1?"Trọn điểm.":"Đạt 90% điểm sau khi dùng gợi ý.","def");
+  const result=block("Cần ôn lại","Một đáp án đúng: "+problem.answer,"bad");
+  const steps=make("ol","","solution");
+  for (const step of problem.steps) steps.append(make("li",step));
+  result.append(steps,link("Xem lại lý thuyết",problem.topic.lesson));
+  return result;
+}
+function renderPractice(previous) {
+  const topic=DATA.quiz.find(item=>item.id===$("topic").value);
+  const problem=generate(topic,previous);
+  const form=make("form");
+  const view=question(problem,"practice-answer",true);
+  const grade=make("button","Chấm bài","primary"), retry=make("button","Làm lại");
+  retry.type="button";
+  const actions=make("div","","row"), result=make("div");
+  result.setAttribute("aria-live","polite");
+  actions.append(grade,retry);
+  form.append(view.field,actions,result);
+  form.addEventListener("submit", event=>{
+    event.preventDefault();
+    if (grade.disabled) return;
+    const score=view.grade();
+    remember(problem,score);
+    saveProgress();
+    grade.disabled=true;
+    result.replaceChildren(make("p",score>=.7?"Hoàn thành":"Dưới 70% · Bạn có thể ôn lại hoặc luyện dạng tiếp theo.","status"),feedback(problem,score));
+  });
+  retry.addEventListener("click",()=>{
+    renderPractice(problem);
+    $("practice").querySelector("textarea, input")?.focus();
+  });
+  $("practice").replaceChildren(form);
+}
+$("topic").addEventListener("change",()=>renderPractice());
+$("practice-chapter").addEventListener("change",()=>selectPracticeChapter(Number($("practice-chapter").value)));
+$("exam-chapter").addEventListener("change",()=>{$("kiem-tra").dataset.chapter=$("exam-chapter").value;});
+let stopExam=null;
+function startExam(mock) {
+  const form=$("exam"), status=$("exam-result"), clock=$("clock");
+  const chapter=Number($("exam-chapter").value);
+  $("start").disabled=$("mock").disabled=$("exam-chapter").disabled=true;
+  status.replaceChildren();
+  form.replaceChildren();
+  const problems=shuffle(topicsFor(chapter)).slice(0,DATA.exam.questions).map(topic=>generate(topic,undefined,true));
+  const views=problems.map((problem,i)=>question(problem,"exam-"+i,!mock));
+  form.append(...views.map(({field})=>field),make("button","Nộp bài","primary"));
+  const deadline=Date.now()+DATA.exam.minutes*60000;
+  const finish=timedOut=>{
+    if (!stopExam) return;
+    stopExam();
+    stopExam=null;
+    const scores=views.map(view=>view.grade());
+    const percent=Math.round(100*scores.reduce((sum,score)=>sum+score,0)/scores.length);
+    problems.forEach((problem,i)=>remember(problem,scores[i]));
+    const best=Math.max(history.exams[chapter]?.best||0,percent/100);
+    history.exams[chapter]={latest:percent/100,best};
+    saveProgress();
+    form.lastElementChild.disabled=true;
+    $("start").disabled=$("mock").disabled=$("exam-chapter").disabled=false;
+    clock.textContent=timedOut?"Hết giờ · Đã tự động nộp bài.":"Đã nộp bài.";
+    status.append(make("h3","Chương "+chapter+" · "+percent+"% · "+(percent>=70?"Hoàn thành":"Nên ôn lại")), ...problems.map((problem,i)=>{
+      const item=make("div");
+      item.append(make("h4",(i+1)+". "+problem.topic.title),feedback(problem,scores[i]));
+      return item;
+    }));
+    status.tabIndex=-1;
+    status.focus();
+  };
+  const tick=()=>{
+    const seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+    clock.textContent=(mock?"Thi thử":"Kiểm tra chương")+" · "+Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0");
+    if (!seconds) finish(true);
+  };
+  const timer=setInterval(tick,250);
+  stopExam=()=>clearInterval(timer);
+  form.onsubmit=event=>{
+    event.preventDefault();
+    finish(Date.now()>=deadline);
+  };
+  tick();
+  form.querySelector("textarea, input")?.focus();
+}
+$("start").addEventListener("click",()=>startExam(false));
+$("mock").addEventListener("click",()=>startExam(true));
+let flashIndex=0, flipped=false;
+function renderFlash() {
+  const chapter=Number($("flash-chapter").value);
+  const cards=DATA.flashcards.filter(card=>card[0]===chapter);
+  const [,front,back,lesson]=cards[flashIndex];
+  $("flashcard").dataset.chapter=chapter;
+  $("flash-count").textContent="Thẻ "+(flashIndex+1)+"/"+cards.length;
+  $("flash-face").textContent=flipped?back:front;
+  $("flash-flip").textContent=flipped?"Xem câu hỏi":"Lật thẻ";
+  $("flash-flip").setAttribute("aria-pressed",String(flipped));
+  $("flash-link").replaceChildren(link("Xem lại lý thuyết",lesson));
+  $("flash-prev").disabled=flashIndex===0;
+  $("flash-next").disabled=flashIndex===cards.length-1;
+}
+function moveFlash(index) {
+  flashIndex=index;
+  flipped=false;
+  renderFlash();
+}
+$("flash-prev").onclick=()=>moveFlash(flashIndex-1);
+$("flash-next").onclick=()=>moveFlash(flashIndex+1);
+$("flash-chapter").onchange=()=>moveFlash(0);
+$("flash-flip").onclick=()=>{flipped=!flipped;renderFlash();};
+for(const [chapter,title,summary,lesson] of DATA.cheat) {
+  const item=block(title,summary,"def");
+  item.dataset.chapter=chapter;
+  item.append(link("Đọc mục liên quan",lesson));
+  $("cheat").append(item);
+}
+const percentage=value=>value===undefined?"—":Math.round(value*100)+"%";
+function renderStats() {
+  const statistics=$("statistics"), chart=make("div","","chart");
+  const weak=new Set();
+  const table=make("table"), head=make("thead"), header=make("tr"), body=make("tbody");
+  for(const label of ["Bài","Gần nhất","Cao nhất"]) {
+    const cell=make("th",label);
+    cell.scope="col";
+    header.append(cell);
+  }
+  head.append(header);
+  table.append(head,body);
+  function scoreRow(title,latest,best) {
+    const row=make("tr"), cell=make("th",title);
+    cell.scope="row";
+    row.append(cell,make("td",percentage(latest)),make("td",percentage(best)));
+    body.append(row);
+  }
+  for(const chapter of DATA.chapters) {
+    const topics=topicsFor(chapter.id);
+    const scores=topics.map(topic=>history.scores[topic.id]??progress[topic.id]).filter(value=>value!==undefined);
+    const average=scores.length?scores.reduce((a,b)=>a+b,0)/scores.length:undefined;
+    const row=make("div","","chart-row"), track=make("div","","chart-track"), bar=make("div","","chart-bar");
+    row.dataset.chapter=chapter.id;
+    bar.style.height=(average??0)*100+"%";
+    track.setAttribute("aria-hidden","true");
+    track.append(bar);
+    row.append(track,make("strong","Chương "+chapter.id),make("small",average===undefined?"Chưa có điểm":percentage(average)));
+    chart.append(row);
+    for(const topic of topics) {
+      const latest=history.scores[topic.id]??progress[topic.id];
+      const best=progress[topic.id];
+      scoreRow(topic.title,latest,best);
+      if(latest!==undefined&&latest<.7) weak.add(topic.lesson);
+    }
+    scoreRow("Kiểm tra Chương "+chapter.id,history.exams[chapter.id]?.latest,history.exams[chapter.id]?.best);
+  }
+  const listOfWeak=make("ul");
+  for(const {id,title} of DATA.lessons.filter(lesson=>weak.has(lesson.id))) {
+    const item=make("li");
+    item.append(link(title,id));
+    listOfWeak.append(item);
+  }
+  statistics.replaceChildren(make("h3","Điểm trung bình theo chương"),make("p","Tính từ điểm gần nhất của các dạng đã chấm.","muted"),chart,make("h3","Điểm từng bài"),table,make("h3","Chủ đề yếu"),
+    weak.size?listOfWeak:make("p","Chưa có chủ đề nào dưới 70%."),
+    make("p",history.missed.length+" câu sai đang chờ ôn lại."));
+  $("review-start").disabled=!history.missed.length;
+}
+function renderReview(index=0) {
+  const view=$("review");
+  if(!history.missed.length) {
+    view.replaceChildren(make("p","Bạn đã ôn xong các câu sai."));
+    return;
+  }
+  const item=history.missed[index%history.missed.length];
+  const topic=DATA.quiz.find(candidate=>candidate.id===item.id);
+  const problem=makeProblem(topic,item.seed,item.variant);
+  const form=make("form"), questionView=question(problem,"review-answer",true);
+  const submit=make("button","Chấm câu ôn tập","primary"), next=make("button","Câu kế tiếp"), result=make("div");
+  next.type="button";
+  result.setAttribute("aria-live","polite");
+  const actions=make("div","","row");
+  actions.append(submit,next);
+  form.append(questionView.field,actions,result);
+  next.onclick=()=>{
+    renderReview(submit.disabled&&!history.missed.includes(item)?index:index+1);
+    view.querySelector("textarea,input")?.focus();
+  };
+  form.onsubmit=event=>{
+    event.preventDefault();
+    if(submit.disabled) return;
+    const score=questionView.grade();
+    remember(problem,score);
+    saveProgress();
+    submit.disabled=true;
+    result.replaceChildren(feedback(problem,score));
+  };
+  view.dataset.chapter=topic.chapter;
+  view.replaceChildren(form);
+}
+$("review-start").onclick=()=>{
+  renderReview();
+  $("review").querySelector("textarea,input")?.focus();
+};
+showProgress();
+renderStats();
+renderFlash();
+selectPracticeChapter(1);
+
+</script>
+</body>
+</html>
